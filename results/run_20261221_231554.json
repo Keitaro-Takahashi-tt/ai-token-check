@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "model": "qwen3:8b",
+    "backend": "ollama",
+    "format": "csv",
+    "batch_size": 20,
+    "batches": [
+      0
+    ],
+    "repeats": 1,
+    "num_ctx": 16384,
+    "think": "on",
+    "questions": [
+      "q1",
+      "q5"
+    ]
+  },
+  "records": [
+    {
+      "batch": 0,
+      "repeat": 1,
+      "text": "{\n\n\"q1\": 2475000,\n\"q5\": \"P0016\"\n}",
+      "thinking_chars": 3527,
+      "input_tokens": 2177,
+      "output_tokens": 2484,
+      "seconds": 422.3103261999968,
+      "answers": {
+        "q1": 2475000,
+        "q5": "P0016"
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2475000,
+          "answer": 2475000,
+          "parsed": 2475000.0,
+          "rel_error": 0.0,
+          "correct": true
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0016",
+          "answer": "P0016",
+          "parsed": [
+            "P0016"
+          ],
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

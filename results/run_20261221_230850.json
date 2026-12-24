@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "model": "qwen3:8b",
+    "backend": "ollama",
+    "format": "csv",
+    "batch_size": 20,
+    "batches": [
+      0
+    ],
+    "repeats": 3,
+    "num_ctx": 16384,
+    "think": "off",
+    "questions": [
+      "q1",
+      "q5"
+    ]
+  },
+  "records": [
+    {
+      "batch": 0,
+      "repeat": 1,
+      "text": "{\"q1\": 2721600, \"q5\": \"P0020\"}",
+      "thinking_chars": 0,
+      "input_tokens": 2183,
+      "output_tokens": 25,
+      "seconds": 9.636028200002329,
+      "answers": {
+        "q1": 2721600,
+        "q5": "P0020"
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2475000,
+          "answer": 2721600,
+          "parsed": 2721600.0,
+          "rel_error": 0.09963636363636363,
+          "correct": false
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0016",
+          "answer": "P0020",
+          "parsed": [
+            "P0020"
+          ],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "batch": 0,
+      "repeat": 2,
+      "text": "{\"q1\": 2692200, \"q5\": \"P0020\"}",
+      "thinking_chars": 0,
+      "input_tokens": 2183,
+      "output_tokens": 25,
+      "seconds": 5.51789909999934,
+      "answers": {
+        "q1": 2692200,
+        "q5": "P0020"
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2475000,
+          "answer": 2692200,
+          "parsed": 2692200.0,
+          "rel_error": 0.08775757575757576,
+          "correct": false
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0016",
+          "answer": "P0020",
+          "parsed": [
+            "P0020"
+          ],
+          "correct": false
+        }
+      ]
+    },
+    {
+      "batch": 0,
+      "repeat": 3,
+      "text": "{\"q1\": 2828000, \"q5\": \"P0020\"}",
+      "thinking_chars": 0,
+      "input_tokens": 2183,
+      "output_tokens": 25,
+      "seconds": 5.442805300001055,
+      "answers": {
+        "q1": 2828000,
+        "q5": "P0020"
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2475000,
+          "answer": 2828000,
+          "parsed": 2828000.0,
+          "rel_error": 0.14262626262626263,
+          "correct": false
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0016",
+          "answer": "P0020",
+          "parsed": [
+            "P0020"
+          ],
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

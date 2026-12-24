@@ -1,0 +1,6199 @@
+{
+  "meta": {
+    "model": "qwen3:8b",
+    "backend": "ollama",
+    "format": "csv",
+    "batch_size": 20,
+    "batches": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "repeats": 1,
+    "num_ctx": 16384
+  },
+  "records": [
+    {
+      "batch": 0,
+      "repeat": 1,
+      "text": "{\"q1\": 2549300, \"q2\": 1243920, \"q3\": \"P0019\", \"q4\": 5, \"q5\": \"P0020\", \"q6\": 278600, \"q7\": [\"P0005\", \"P0019\"], \"q8\": [\"P0012\", \"P0006\", \"P0008\"], \"q9\": -11.7}",
+      "input_tokens": 2603,
+      "output_tokens": 121,
+      "seconds": 23.160518599999705,
+      "answers": {
+        "q1": 2549300,
+        "q2": 1243920,
+        "q3": "P0019",
+        "q4": 5,
+        "q5": "P0020",
+        "q6": 278600,
+        "q7": [
+          "P0005",
+          "P0019"
+        ],
+        "q8": [
+          "P0012",
+          "P0006",
+          "P0008"
+        ],
+        "q9": -11.7
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2475000,
+          "answer": 2549300,
+          "parsed": 2549300.0,
+          "rel_error": 0.03002020202020202,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 793474,
+          "answer": 1243920,
+          "parsed": 1243920.0,
+          "rel_error": 0.5676884182720543,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0020",
+          "answer": "P0019",
+          "parsed": [
+            "P0019"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 0,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": false,
+          "abs_error": 5.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0016",
+          "answer": "P0020",
+          "parsed": [
+            "P0020"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 423080,
+          "answer": 278600,
+          "parsed": 278600.0,
+          "rel_error": -0.3414956982131039,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0002",
+            "P0003",
+            "P0004",
+            "P0005",
+            "P0013",
+            "P0014",
+            "P0015",
+            "P0016"
+          ],
+          "answer": [
+            "P0005",
+            "P0019"
+          ],
+          "parsed": [
+            "P0005",
+            "P0019"
+          ],
+          "correct": false,
+          "missing": [
+            "P0002",
+            "P0003",
+            "P0004",
+            "P0013",
+            "P0014",
+            "P0015",
+            "P0016"
+          ],
+          "extra": [
+            "P0019"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0012",
+            "P0008",
+            "P0011"
+          ],
+          "answer": [
+            "P0012",
+            "P0006",
+            "P0008"
+          ],
+          "parsed": [
+            "P0012",
+            "P0006",
+            "P0008"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -7.3,
+          "answer": -11.7,
+          "parsed": -11.7,
+          "abs_error": -4.4,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "repeat": 1,
+      "text": "{\"q1\": 2396200, \"q2\": 505124, \"q3\": \"P0035\", \"q4\": 5, \"q5\": \"P0032\", \"q6\": 133560, \"q7\": [\"P0029\", \"P0039\"], \"q8\": [\"P0021\", \"P0024\", \"P0030\"], \"q9\": -10.4}",
+      "input_tokens": 2586,
+      "output_tokens": 120,
+      "seconds": 81.95032369999899,
+      "answers": {
+        "q1": 2396200,
+        "q2": 505124,
+        "q3": "P0035",
+        "q4": 5,
+        "q5": "P0032",
+        "q6": 133560,
+        "q7": [
+          "P0029",
+          "P0039"
+        ],
+        "q8": [
+          "P0021",
+          "P0024",
+          "P0030"
+        ],
+        "q9": -10.4
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2233010,
+          "answer": 2396200,
+          "parsed": 2396200.0,
+          "rel_error": 0.07308072959816571,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 616713,
+          "answer": 505124,
+          "parsed": 505124.0,
+          "rel_error": -0.18094154006807056,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0036",
+          "answer": "P0035",
+          "parsed": [
+            "P0035"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": false,
+          "abs_error": 2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0024",
+          "answer": "P0032",
+          "parsed": [
+            "P0032"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 66060,
+          "answer": 133560,
+          "parsed": 133560.0,
+          "rel_error": 1.021798365122616,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0021",
+            "P0034",
+            "P0039"
+          ],
+          "answer": [
+            "P0029",
+            "P0039"
+          ],
+          "parsed": [
+            "P0029",
+            "P0039"
+          ],
+          "correct": false,
+          "missing": [
+            "P0021",
+            "P0034"
+          ],
+          "extra": [
+            "P0029"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0024",
+            "P0021",
+            "P0029"
+          ],
+          "answer": [
+            "P0021",
+            "P0024",
+            "P0030"
+          ],
+          "parsed": [
+            "P0021",
+            "P0024",
+            "P0030"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 10.7,
+          "answer": -10.4,
+          "parsed": -10.4,
+          "abs_error": -21.1,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "repeat": 1,
+      "text": "{\"q1\": 2196400, \"q2\": 1519280, \"q3\": \"P0055\", \"q4\": 6, \"q5\": \"P0056\", \"q6\": 203620, \"q7\": [\"P0041\", \"P0053\", \"P0058\"], \"q8\": [\"P0044\", \"P0055\", \"P0043\"], \"q9\": -10.5}",
+      "input_tokens": 2594,
+      "output_tokens": 128,
+      "seconds": 84.02018119999957,
+      "answers": {
+        "q1": 2196400,
+        "q2": 1519280,
+        "q3": "P0055",
+        "q4": 6,
+        "q5": "P0056",
+        "q6": 203620,
+        "q7": [
+          "P0041",
+          "P0053",
+          "P0058"
+        ],
+        "q8": [
+          "P0044",
+          "P0055",
+          "P0043"
+        ],
+        "q9": -10.5
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 1819020,
+          "answer": 2196400,
+          "parsed": 2196400.0,
+          "rel_error": 0.2074633593913206,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 637549,
+          "answer": 1519280,
+          "parsed": 1519280.0,
+          "rel_error": 1.3830011497155512,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0048",
+          "answer": "P0055",
+          "parsed": [
+            "P0055"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 2,
+          "answer": 6,
+          "parsed": 6.0,
+          "correct": false,
+          "abs_error": 4.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0055",
+          "answer": "P0056",
+          "parsed": [
+            "P0056"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 241080,
+          "answer": 203620,
+          "parsed": 203620.0,
+          "rel_error": -0.1553841048614568,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0041",
+            "P0045",
+            "P0048",
+            "P0049",
+            "P0055",
+            "P0056",
+            "P0057",
+            "P0060"
+          ],
+          "answer": [
+            "P0041",
+            "P0053",
+            "P0058"
+          ],
+          "parsed": [
+            "P0041",
+            "P0053",
+            "P0058"
+          ],
+          "correct": false,
+          "missing": [
+            "P0045",
+            "P0048",
+            "P0049",
+            "P0055",
+            "P0056",
+            "P0057",
+            "P0060"
+          ],
+          "extra": [
+            "P0053",
+            "P0058"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0055",
+            "P0044",
+            "P0048"
+          ],
+          "answer": [
+            "P0044",
+            "P0055",
+            "P0043"
+          ],
+          "parsed": [
+            "P0044",
+            "P0055",
+            "P0043"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -4.9,
+          "answer": -10.5,
+          "parsed": -10.5,
+          "abs_error": -5.6,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "repeat": 1,
+      "text": "{\"q1\": 4264160, \"q2\": 2176650, \"q3\": \"P0076\", \"q4\": 11, \"q5\": \"P0074\", \"q6\": 373470, \"q7\": [\"P0063\", \"P0070\", \"P0073\", \"P0075\", \"P0079\"], \"q8\": [\"P0067\", \"P0065\", \"P0063\"], \"q9\": -13.3}",
+      "input_tokens": 2633,
+      "output_tokens": 143,
+      "seconds": 92.31637310000042,
+      "answers": {
+        "q1": 4264160,
+        "q2": 2176650,
+        "q3": "P0076",
+        "q4": 11,
+        "q5": "P0074",
+        "q6": 373470,
+        "q7": [
+          "P0063",
+          "P0070",
+          "P0073",
+          "P0075",
+          "P0079"
+        ],
+        "q8": [
+          "P0067",
+          "P0065",
+          "P0063"
+        ],
+        "q9": -13.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 4248110,
+          "answer": 4264160,
+          "parsed": 4264160.0,
+          "rel_error": 0.0037781507541000585,
+          "correct": true
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1813590,
+          "answer": 2176650,
+          "parsed": 2176650.0,
+          "rel_error": 0.20018857624931766,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0080",
+          "answer": "P0076",
+          "parsed": [
+            "P0076"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 2,
+          "answer": 11,
+          "parsed": 11.0,
+          "correct": false,
+          "abs_error": 9.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0061",
+          "answer": "P0074",
+          "parsed": [
+            "P0074"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 1000070,
+          "answer": 373470,
+          "parsed": 373470.0,
+          "rel_error": -0.6265561410701251,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0062",
+            "P0066",
+            "P0069",
+            "P0070",
+            "P0077",
+            "P0080"
+          ],
+          "answer": [
+            "P0063",
+            "P0070",
+            "P0073",
+            "P0075",
+            "P0079"
+          ],
+          "parsed": [
+            "P0063",
+            "P0070",
+            "P0073",
+            "P0075",
+            "P0079"
+          ],
+          "correct": false,
+          "missing": [
+            "P0062",
+            "P0066",
+            "P0069",
+            "P0077",
+            "P0080"
+          ],
+          "extra": [
+            "P0063",
+            "P0073",
+            "P0075",
+            "P0079"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0067",
+            "P0076",
+            "P0068"
+          ],
+          "answer": [
+            "P0067",
+            "P0065",
+            "P0063"
+          ],
+          "parsed": [
+            "P0067",
+            "P0065",
+            "P0063"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -0.1,
+          "answer": -13.3,
+          "parsed": -13.3,
+          "abs_error": -13.2,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "repeat": 1,
+      "text": "{\"q1\": 262980, \"q2\": 176890, \"q3\": \"P0095\", \"q4\": 12, \"q5\": \"P0098\", \"q6\": 158910, \"q7\": [\"P0081\", \"P0090\", \"P0093\"], \"q8\": [\"P0095\", \"P0091\", \"P0094\"], \"q9\": -16.9}",
+      "input_tokens": 2575,
+      "output_tokens": 127,
+      "seconds": 79.79837969999971,
+      "answers": {
+        "q1": 262980,
+        "q2": 176890,
+        "q3": "P0095",
+        "q4": 12,
+        "q5": "P0098",
+        "q6": 158910,
+        "q7": [
+          "P0081",
+          "P0090",
+          "P0093"
+        ],
+        "q8": [
+          "P0095",
+          "P0091",
+          "P0094"
+        ],
+        "q9": -16.9
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 1591620,
+          "answer": 262980,
+          "parsed": 262980.0,
+          "rel_error": -0.8347721189731218,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 544269,
+          "answer": 176890,
+          "parsed": 176890.0,
+          "rel_error": -0.6749952688835852,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0084",
+          "answer": "P0095",
+          "parsed": [
+            "P0095"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 12,
+          "parsed": 12.0,
+          "correct": false,
+          "abs_error": 9.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0093",
+          "answer": "P0098",
+          "parsed": [
+            "P0098"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 243980,
+          "answer": 158910,
+          "parsed": 158910.0,
+          "rel_error": -0.3486761209935241,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0083",
+            "P0084",
+            "P0086",
+            "P0088",
+            "P0090",
+            "P0094",
+            "P0095",
+            "P0097",
+            "P0098",
+            "P0100"
+          ],
+          "answer": [
+            "P0081",
+            "P0090",
+            "P0093"
+          ],
+          "parsed": [
+            "P0081",
+            "P0090",
+            "P0093"
+          ],
+          "correct": false,
+          "missing": [
+            "P0083",
+            "P0084",
+            "P0086",
+            "P0088",
+            "P0094",
+            "P0095",
+            "P0097",
+            "P0098",
+            "P0100"
+          ],
+          "extra": [
+            "P0081",
+            "P0093"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0095",
+            "P0081",
+            "P0094"
+          ],
+          "answer": [
+            "P0095",
+            "P0091",
+            "P0094"
+          ],
+          "parsed": [
+            "P0095",
+            "P0091",
+            "P0094"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -0.8,
+          "answer": -16.9,
+          "parsed": -16.9,
+          "abs_error": -16.1,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "repeat": 1,
+      "text": "{\"q1\": 1480140, \"q2\": 1596696, \"q3\": \"P0115\", \"q4\": 6, \"q5\": \"P0118\", \"q6\": 137660, \"q7\": [\"P0103\", \"P0109\", \"P0119\"], \"q8\": [\"P0115\", \"P0116\", \"P0104\"], \"q9\": -13.5}",
+      "input_tokens": 2584,
+      "output_tokens": 128,
+      "seconds": 80.46125129999928,
+      "answers": {
+        "q1": 1480140,
+        "q2": 1596696,
+        "q3": "P0115",
+        "q4": 6,
+        "q5": "P0118",
+        "q6": 137660,
+        "q7": [
+          "P0103",
+          "P0109",
+          "P0119"
+        ],
+        "q8": [
+          "P0115",
+          "P0116",
+          "P0104"
+        ],
+        "q9": -13.5
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 1501480,
+          "answer": 1480140,
+          "parsed": 1480140.0,
+          "rel_error": -0.01421264352505528,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 561292,
+          "answer": 1596696,
+          "parsed": 1596696.0,
+          "rel_error": 1.8446797745202141,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0109",
+          "answer": "P0115",
+          "parsed": [
+            "P0115"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 6,
+          "parsed": 6.0,
+          "correct": false,
+          "abs_error": 2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0118",
+          "answer": "P0118",
+          "parsed": [
+            "P0118"
+          ],
+          "correct": true
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 373100,
+          "answer": 137660,
+          "parsed": 137660.0,
+          "rel_error": -0.6310372554274993,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0106",
+            "P0108",
+            "P0111",
+            "P0112",
+            "P0115",
+            "P0118"
+          ],
+          "answer": [
+            "P0103",
+            "P0109",
+            "P0119"
+          ],
+          "parsed": [
+            "P0103",
+            "P0109",
+            "P0119"
+          ],
+          "correct": false,
+          "missing": [
+            "P0106",
+            "P0108",
+            "P0111",
+            "P0112",
+            "P0115",
+            "P0118"
+          ],
+          "extra": [
+            "P0103",
+            "P0109",
+            "P0119"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0116",
+            "P0115",
+            "P0101"
+          ],
+          "answer": [
+            "P0115",
+            "P0116",
+            "P0104"
+          ],
+          "parsed": [
+            "P0115",
+            "P0116",
+            "P0104"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 2.2,
+          "answer": -13.5,
+          "parsed": -13.5,
+          "abs_error": -15.7,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "repeat": 1,
+      "text": "{\"q1\": 2654400, \"q2\": 1054260, \"q3\": \"P0135\", \"q4\": 14, \"q5\": \"P0138\", \"q6\": 471980, \"q7\": [\"P0123\", \"P0134\", \"P0139\"], \"q8\": [\"P0135\", \"P0136\", \"P0124\"], \"q9\": -15.4}",
+      "input_tokens": 2601,
+      "output_tokens": 129,
+      "seconds": 80.75441769999998,
+      "answers": {
+        "q1": 2654400,
+        "q2": 1054260,
+        "q3": "P0135",
+        "q4": 14,
+        "q5": "P0138",
+        "q6": 471980,
+        "q7": [
+          "P0123",
+          "P0134",
+          "P0139"
+        ],
+        "q8": [
+          "P0135",
+          "P0136",
+          "P0124"
+        ],
+        "q9": -15.4
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2218440,
+          "answer": 2654400,
+          "parsed": 2654400.0,
+          "rel_error": 0.19651647103369935,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 742532,
+          "answer": 1054260,
+          "parsed": 1054260.0,
+          "rel_error": 0.4198175970867249,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0126",
+          "answer": "P0135",
+          "parsed": [
+            "P0135"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 14,
+          "parsed": 14.0,
+          "correct": false,
+          "abs_error": 11.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0133",
+          "answer": "P0138",
+          "parsed": [
+            "P0138"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 571220,
+          "answer": 471980,
+          "parsed": 471980.0,
+          "rel_error": -0.17373341269563392,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0132",
+            "P0133",
+            "P0136",
+            "P0138",
+            "P0139"
+          ],
+          "answer": [
+            "P0123",
+            "P0134",
+            "P0139"
+          ],
+          "parsed": [
+            "P0123",
+            "P0134",
+            "P0139"
+          ],
+          "correct": false,
+          "missing": [
+            "P0132",
+            "P0133",
+            "P0136",
+            "P0138"
+          ],
+          "extra": [
+            "P0123",
+            "P0134"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0136",
+            "P0135",
+            "P0139"
+          ],
+          "answer": [
+            "P0135",
+            "P0136",
+            "P0124"
+          ],
+          "parsed": [
+            "P0135",
+            "P0136",
+            "P0124"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -9.6,
+          "answer": -15.4,
+          "parsed": -15.4,
+          "abs_error": -5.8,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "repeat": 1,
+      "text": "{\n  \"q1\": 4775180,\n  \"q2\": 2781198,\n  \"q3\": \"P0153\",\n  \"q4\": 5,\n  \"q5\": \"P0158\",\n  \"q6\": 159600,\n  \"q7\": [\"P0142\", \"P0146\", \"P0149\", \"P0150\", \"P0157\"],\n  \"q8\": [\"P0153\", \"P0143\", \"P0144\"],\n  \"q9\": -12.6\n}",
+      "input_tokens": 2618,
+      "output_tokens": 153,
+      "seconds": 90.43780849999894,
+      "answers": {
+        "q1": 4775180,
+        "q2": 2781198,
+        "q3": "P0153",
+        "q4": 5,
+        "q5": "P0158",
+        "q6": 159600,
+        "q7": [
+          "P0142",
+          "P0146",
+          "P0149",
+          "P0150",
+          "P0157"
+        ],
+        "q8": [
+          "P0153",
+          "P0143",
+          "P0144"
+        ],
+        "q9": -12.6
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 5266940,
+          "answer": 4775180,
+          "parsed": 4775180.0,
+          "rel_error": -0.09336730625372608,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1907061,
+          "answer": 2781198,
+          "parsed": 2781198.0,
+          "rel_error": 0.4583686625650674,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0158",
+          "answer": "P0153",
+          "parsed": [
+            "P0153"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": false,
+          "abs_error": 2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0149",
+          "answer": "P0158",
+          "parsed": [
+            "P0158"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 258160,
+          "answer": 159600,
+          "parsed": 159600.0,
+          "rel_error": -0.38177874186550975,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0142",
+            "P0149",
+            "P0150",
+            "P0152",
+            "P0154",
+            "P0155"
+          ],
+          "answer": [
+            "P0142",
+            "P0146",
+            "P0149",
+            "P0150",
+            "P0157"
+          ],
+          "parsed": [
+            "P0142",
+            "P0146",
+            "P0149",
+            "P0150",
+            "P0157"
+          ],
+          "correct": false,
+          "missing": [
+            "P0152",
+            "P0154",
+            "P0155"
+          ],
+          "extra": [
+            "P0146",
+            "P0157"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0153",
+            "P0152",
+            "P0159"
+          ],
+          "answer": [
+            "P0153",
+            "P0143",
+            "P0144"
+          ],
+          "parsed": [
+            "P0153",
+            "P0143",
+            "P0144"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 7.7,
+          "answer": -12.6,
+          "parsed": -12.6,
+          "abs_error": -20.3,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "repeat": 1,
+      "text": "{\"q1\": 3123500, \"q2\": 1971662, \"q3\": \"P0176\", \"q4\": 1, \"q5\": \"P0178\", \"q6\": 137690, \"q7\": [\"P0162\", \"P0164\", \"P0170\"], \"q8\": [\"P0163\", \"P0165\", \"P0169\"], \"q9\": -18.5}",
+      "input_tokens": 2587,
+      "output_tokens": 128,
+      "seconds": 83.75027790000058,
+      "answers": {
+        "q1": 3123500,
+        "q2": 1971662,
+        "q3": "P0176",
+        "q4": 1,
+        "q5": "P0178",
+        "q6": 137690,
+        "q7": [
+          "P0162",
+          "P0164",
+          "P0170"
+        ],
+        "q8": [
+          "P0163",
+          "P0165",
+          "P0169"
+        ],
+        "q9": -18.5
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 1983840,
+          "answer": 3123500,
+          "parsed": 3123500.0,
+          "rel_error": 0.5744717315912573,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 634401,
+          "answer": 1971662,
+          "parsed": 1971662.0,
+          "rel_error": 2.1079112422584454,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0171",
+          "answer": "P0176",
+          "parsed": [
+            "P0176"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 1,
+          "answer": 1,
+          "parsed": 1.0,
+          "correct": true,
+          "abs_error": 0.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0165",
+          "answer": "P0178",
+          "parsed": [
+            "P0178"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 291540,
+          "answer": 137690,
+          "parsed": 137690.0,
+          "rel_error": -0.5277148933251012,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0162",
+            "P0164",
+            "P0171",
+            "P0174",
+            "P0175",
+            "P0179"
+          ],
+          "answer": [
+            "P0162",
+            "P0164",
+            "P0170"
+          ],
+          "parsed": [
+            "P0162",
+            "P0164",
+            "P0170"
+          ],
+          "correct": false,
+          "missing": [
+            "P0171",
+            "P0174",
+            "P0175",
+            "P0179"
+          ],
+          "extra": [
+            "P0170"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0169",
+            "P0176",
+            "P0163"
+          ],
+          "answer": [
+            "P0163",
+            "P0165",
+            "P0169"
+          ],
+          "parsed": [
+            "P0163",
+            "P0165",
+            "P0169"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 0.5,
+          "answer": -18.5,
+          "parsed": -18.5,
+          "abs_error": -19.0,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "repeat": 1,
+      "text": "{\"q1\": 4448140, \"q2\": 1480637, \"q3\": \"P0199\", \"q4\": 14, \"q5\": \"P0195\", \"q6\": 545820, \"q7\": [\"P0181\", \"P0182\", \"P0185\", \"P0190\", \"P0195\"], \"q8\": [\"P0199\", \"P0197\", \"P0181\"], \"q9\": -16.7}",
+      "input_tokens": 2630,
+      "output_tokens": 143,
+      "seconds": 90.17329969999992,
+      "answers": {
+        "q1": 4448140,
+        "q2": 1480637,
+        "q3": "P0199",
+        "q4": 14,
+        "q5": "P0195",
+        "q6": 545820,
+        "q7": [
+          "P0181",
+          "P0182",
+          "P0185",
+          "P0190",
+          "P0195"
+        ],
+        "q8": [
+          "P0199",
+          "P0197",
+          "P0181"
+        ],
+        "q9": -16.7
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3374340,
+          "answer": 4448140,
+          "parsed": 4448140.0,
+          "rel_error": 0.3182251936675024,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1208568,
+          "answer": 1480637,
+          "parsed": 1480637.0,
+          "rel_error": 0.2251168324827399,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0185",
+          "answer": "P0199",
+          "parsed": [
+            "P0199"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 14,
+          "parsed": 14.0,
+          "correct": false,
+          "abs_error": 11.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0189",
+          "answer": "P0195",
+          "parsed": [
+            "P0195"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 534010,
+          "answer": 545820,
+          "parsed": 545820.0,
+          "rel_error": 0.022115690717402294,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0185",
+            "P0189",
+            "P0190",
+            "P0198",
+            "P0200"
+          ],
+          "answer": [
+            "P0181",
+            "P0182",
+            "P0185",
+            "P0190",
+            "P0195"
+          ],
+          "parsed": [
+            "P0181",
+            "P0182",
+            "P0185",
+            "P0190",
+            "P0195"
+          ],
+          "correct": false,
+          "missing": [
+            "P0189",
+            "P0198",
+            "P0200"
+          ],
+          "extra": [
+            "P0181",
+            "P0182",
+            "P0195"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0197",
+            "P0199",
+            "P0190"
+          ],
+          "answer": [
+            "P0199",
+            "P0197",
+            "P0181"
+          ],
+          "parsed": [
+            "P0199",
+            "P0197",
+            "P0181"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 10.5,
+          "answer": -16.7,
+          "parsed": -16.7,
+          "abs_error": -27.2,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "repeat": 1,
+      "text": "{\"q1\": 4139200, \"q2\": 4565040, \"q3\": \"P0211\", \"q4\": 4, \"q5\": \"P0218\", \"q6\": 1012200, \"q7\": [\"P0209\", \"P0217\"], \"q8\": [\"P0211\", \"P0201\", \"P0213\"], \"q9\": -12.7}",
+      "input_tokens": 2594,
+      "output_tokens": 122,
+      "seconds": 79.43341399999917,
+      "answers": {
+        "q1": 4139200,
+        "q2": 4565040,
+        "q3": "P0211",
+        "q4": 4,
+        "q5": "P0218",
+        "q6": 1012200,
+        "q7": [
+          "P0209",
+          "P0217"
+        ],
+        "q8": [
+          "P0211",
+          "P0201",
+          "P0213"
+        ],
+        "q9": -12.7
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2565620,
+          "answer": 4139200,
+          "parsed": 4139200.0,
+          "rel_error": 0.6133332293948441,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 956467,
+          "answer": 4565040,
+          "parsed": 4565040.0,
+          "rel_error": 3.7728149533648314,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0219",
+          "answer": "P0211",
+          "parsed": [
+            "P0211"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": true,
+          "abs_error": 0.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0220",
+          "answer": "P0218",
+          "parsed": [
+            "P0218"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 799860,
+          "answer": 1012200,
+          "parsed": 1012200.0,
+          "rel_error": 0.2654714575050634,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0202",
+            "P0204",
+            "P0208",
+            "P0212",
+            "P0213",
+            "P0215",
+            "P0219"
+          ],
+          "answer": [
+            "P0209",
+            "P0217"
+          ],
+          "parsed": [
+            "P0209",
+            "P0217"
+          ],
+          "correct": false,
+          "missing": [
+            "P0202",
+            "P0204",
+            "P0208",
+            "P0212",
+            "P0213",
+            "P0215",
+            "P0219"
+          ],
+          "extra": [
+            "P0209",
+            "P0217"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0211",
+            "P0208",
+            "P0213"
+          ],
+          "answer": [
+            "P0211",
+            "P0201",
+            "P0213"
+          ],
+          "parsed": [
+            "P0211",
+            "P0201",
+            "P0213"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -0.2,
+          "answer": -12.7,
+          "parsed": -12.7,
+          "abs_error": -12.5,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "repeat": 1,
+      "text": "{\"q1\": 3442640, \"q2\": 1128560, \"q3\": \"P0235\", \"q4\": 10, \"q5\": \"P0236\", \"q6\": 283620, \"q7\": [\"P0221\", \"P0223\", \"P0225\", \"P0226\", \"P0227\", \"P0229\", \"P0230\", \"P0231\", \"P0232\", \"P0233\", \"P0234\", \"P0235\", \"P0236\", \"P0237\", \"P0238\", \"P0239\", \"P0240\"], \"q8\": [\"P0235\", \"P0222\", \"P0228\"], \"q9\": -11.7}",
+      "input_tokens": 2625,
+      "output_tokens": 227,
+      "seconds": 95.6910310000003,
+      "answers": {
+        "q1": 3442640,
+        "q2": 1128560,
+        "q3": "P0235",
+        "q4": 10,
+        "q5": "P0236",
+        "q6": 283620,
+        "q7": [
+          "P0221",
+          "P0223",
+          "P0225",
+          "P0226",
+          "P0227",
+          "P0229",
+          "P0230",
+          "P0231",
+          "P0232",
+          "P0233",
+          "P0234",
+          "P0235",
+          "P0236",
+          "P0237",
+          "P0238",
+          "P0239",
+          "P0240"
+        ],
+        "q8": [
+          "P0235",
+          "P0222",
+          "P0228"
+        ],
+        "q9": -11.7
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2438660,
+          "answer": 3442640,
+          "parsed": 3442640.0,
+          "rel_error": 0.41169330698006285,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 886745,
+          "answer": 1128560,
+          "parsed": 1128560.0,
+          "rel_error": 0.2726995923292491,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0224",
+          "answer": "P0235",
+          "parsed": [
+            "P0235"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 2,
+          "answer": 10,
+          "parsed": 10.0,
+          "correct": false,
+          "abs_error": 8.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0236",
+          "answer": "P0236",
+          "parsed": [
+            "P0236"
+          ],
+          "correct": true
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 404070,
+          "answer": 283620,
+          "parsed": 283620.0,
+          "rel_error": -0.2980919147672433,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0227",
+            "P0229",
+            "P0234",
+            "P0236",
+            "P0239",
+            "P0240"
+          ],
+          "answer": [
+            "P0221",
+            "P0223",
+            "P0225",
+            "P0226",
+            "P0227",
+            "P0229",
+            "P0230",
+            "P0231",
+            "P0232",
+            "P0233",
+            "P0234",
+            "P0235",
+            "P0236",
+            "P0237",
+            "P0238",
+            "P0239",
+            "P0240"
+          ],
+          "parsed": [
+            "P0221",
+            "P0223",
+            "P0225",
+            "P0226",
+            "P0227",
+            "P0229",
+            "P0230",
+            "P0231",
+            "P0232",
+            "P0233",
+            "P0234",
+            "P0235",
+            "P0236",
+            "P0237",
+            "P0238",
+            "P0239",
+            "P0240"
+          ],
+          "correct": false,
+          "missing": [],
+          "extra": [
+            "P0221",
+            "P0223",
+            "P0225",
+            "P0226",
+            "P0230",
+            "P0231",
+            "P0232",
+            "P0233",
+            "P0235",
+            "P0237",
+            "P0238"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0222",
+            "P0226",
+            "P0235"
+          ],
+          "answer": [
+            "P0235",
+            "P0222",
+            "P0228"
+          ],
+          "parsed": [
+            "P0235",
+            "P0222",
+            "P0228"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 15.2,
+          "answer": -11.7,
+          "parsed": -11.7,
+          "abs_error": -26.9,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "repeat": 1,
+      "text": "{\"q1\": 2757620, \"q2\": 1163460, \"q3\": \"P0256\", \"q4\": 3, \"q5\": \"P0254\", \"q6\": 528340, \"q7\": [\"P0249\", \"P0259\"], \"q8\": [\"P0254\", \"P0256\", \"P0249\"], \"q9\": -15.2}",
+      "input_tokens": 2582,
+      "output_tokens": 121,
+      "seconds": 79.04799679999996,
+      "answers": {
+        "q1": 2757620,
+        "q2": 1163460,
+        "q3": "P0256",
+        "q4": 3,
+        "q5": "P0254",
+        "q6": 528340,
+        "q7": [
+          "P0249",
+          "P0259"
+        ],
+        "q8": [
+          "P0254",
+          "P0256",
+          "P0249"
+        ],
+        "q9": -15.2
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 1747280,
+          "answer": 2757620,
+          "parsed": 2757620.0,
+          "rel_error": 0.5782358866352273,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 577285,
+          "answer": 1163460,
+          "parsed": 1163460.0,
+          "rel_error": 1.0153996726053856,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0248",
+          "answer": "P0256",
+          "parsed": [
+            "P0256"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 5,
+          "answer": 3,
+          "parsed": 3.0,
+          "correct": false,
+          "abs_error": -2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0252",
+          "answer": "P0254",
+          "parsed": [
+            "P0254"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 436440,
+          "answer": 528340,
+          "parsed": 528340.0,
+          "rel_error": 0.2105673173861241,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0241",
+            "P0243",
+            "P0244",
+            "P0245",
+            "P0251",
+            "P0252",
+            "P0255",
+            "P0257",
+            "P0258"
+          ],
+          "answer": [
+            "P0249",
+            "P0259"
+          ],
+          "parsed": [
+            "P0249",
+            "P0259"
+          ],
+          "correct": false,
+          "missing": [
+            "P0241",
+            "P0243",
+            "P0244",
+            "P0245",
+            "P0251",
+            "P0252",
+            "P0255",
+            "P0257",
+            "P0258"
+          ],
+          "extra": [
+            "P0249",
+            "P0259"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0260",
+            "P0249",
+            "P0253"
+          ],
+          "answer": [
+            "P0254",
+            "P0256",
+            "P0249"
+          ],
+          "parsed": [
+            "P0254",
+            "P0256",
+            "P0249"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 3.4,
+          "answer": -15.2,
+          "parsed": -15.2,
+          "abs_error": -18.6,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "repeat": 1,
+      "text": "{\"q1\": 4249060, \"q2\": 1176564, \"q3\": \"P0275\", \"q4\": 4, \"q5\": \"P0268\", \"q6\": 977910, \"q7\": [\"P0261\", \"P0262\", \"P0270\", \"P0271\", \"P0273\"], \"q8\": [\"P0265\", \"P0274\", \"P0264\"], \"q9\": -10.7}",
+      "input_tokens": 2618,
+      "output_tokens": 142,
+      "seconds": 84.01492349999899,
+      "answers": {
+        "q1": 4249060,
+        "q2": 1176564,
+        "q3": "P0275",
+        "q4": 4,
+        "q5": "P0268",
+        "q6": 977910,
+        "q7": [
+          "P0261",
+          "P0262",
+          "P0270",
+          "P0271",
+          "P0273"
+        ],
+        "q8": [
+          "P0265",
+          "P0274",
+          "P0264"
+        ],
+        "q9": -10.7
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3635380,
+          "answer": 4249060,
+          "parsed": 4249060.0,
+          "rel_error": 0.16880766247269888,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1236624,
+          "answer": 1176564,
+          "parsed": 1176564.0,
+          "rel_error": -0.04856771338741606,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0276",
+          "answer": "P0275",
+          "parsed": [
+            "P0275"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 1,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": false,
+          "abs_error": 3.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0272",
+          "answer": "P0268",
+          "parsed": [
+            "P0268"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 910090,
+          "answer": 977910,
+          "parsed": 977910.0,
+          "rel_error": 0.07452010240745421,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0265",
+            "P0277"
+          ],
+          "answer": [
+            "P0261",
+            "P0262",
+            "P0270",
+            "P0271",
+            "P0273"
+          ],
+          "parsed": [
+            "P0261",
+            "P0262",
+            "P0270",
+            "P0271",
+            "P0273"
+          ],
+          "correct": false,
+          "missing": [
+            "P0265",
+            "P0277"
+          ],
+          "extra": [
+            "P0261",
+            "P0262",
+            "P0270",
+            "P0271",
+            "P0273"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0265",
+            "P0274",
+            "P0275"
+          ],
+          "answer": [
+            "P0265",
+            "P0274",
+            "P0264"
+          ],
+          "parsed": [
+            "P0265",
+            "P0274",
+            "P0264"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 16.4,
+          "answer": -10.7,
+          "parsed": -10.7,
+          "abs_error": -27.1,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 14,
+      "repeat": 1,
+      "text": "{\"q1\": 2243660, \"q2\": 1466469, \"q3\": \"P0298\", \"q4\": 10, \"q5\": \"P0300\", \"q6\": 511040, \"q7\": [\"P0283\", \"P0296\", \"P0299\"], \"q8\": [\"P0299\", \"P0284\", \"P0286\"], \"q9\": -1.4}",
+      "input_tokens": 2628,
+      "output_tokens": 128,
+      "seconds": 81.34784770000078,
+      "answers": {
+        "q1": 2243660,
+        "q2": 1466469,
+        "q3": "P0298",
+        "q4": 10,
+        "q5": "P0300",
+        "q6": 511040,
+        "q7": [
+          "P0283",
+          "P0296",
+          "P0299"
+        ],
+        "q8": [
+          "P0299",
+          "P0284",
+          "P0286"
+        ],
+        "q9": -1.4
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2926260,
+          "answer": 2243660,
+          "parsed": 2243660.0,
+          "rel_error": -0.23326703710538366,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 991866,
+          "answer": 1466469,
+          "parsed": 1466469.0,
+          "rel_error": 0.4784950789723612,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0297",
+          "answer": "P0298",
+          "parsed": [
+            "P0298"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 6,
+          "answer": 10,
+          "parsed": 10.0,
+          "correct": false,
+          "abs_error": 4.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0290",
+          "answer": "P0300",
+          "parsed": [
+            "P0300"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 788410,
+          "answer": 511040,
+          "parsed": 511040.0,
+          "rel_error": -0.35180933778110374,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0282",
+            "P0284",
+            "P0285",
+            "P0286",
+            "P0292",
+            "P0293",
+            "P0295",
+            "P0296",
+            "P0297",
+            "P0298"
+          ],
+          "answer": [
+            "P0283",
+            "P0296",
+            "P0299"
+          ],
+          "parsed": [
+            "P0283",
+            "P0296",
+            "P0299"
+          ],
+          "correct": false,
+          "missing": [
+            "P0282",
+            "P0284",
+            "P0285",
+            "P0286",
+            "P0292",
+            "P0293",
+            "P0295",
+            "P0297",
+            "P0298"
+          ],
+          "extra": [
+            "P0283",
+            "P0299"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0281",
+            "P0284",
+            "P0294"
+          ],
+          "answer": [
+            "P0299",
+            "P0284",
+            "P0286"
+          ],
+          "parsed": [
+            "P0299",
+            "P0284",
+            "P0286"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 1.9,
+          "answer": -1.4,
+          "parsed": -1.4,
+          "abs_error": -3.3,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 15,
+      "repeat": 1,
+      "text": "{\"q1\": 4411200, \"q2\": 2287240, \"q3\": \"P0319\", \"q4\": 6, \"q5\": \"P0318\", \"q6\": 314320, \"q7\": [\"P0306\", \"P0310\", \"P0315\"], \"q8\": [\"P0319\", \"P0304\", \"P0305\"], \"q9\": -19.2}",
+      "input_tokens": 2609,
+      "output_tokens": 128,
+      "seconds": 84.66721890000008,
+      "answers": {
+        "q1": 4411200,
+        "q2": 2287240,
+        "q3": "P0319",
+        "q4": 6,
+        "q5": "P0318",
+        "q6": 314320,
+        "q7": [
+          "P0306",
+          "P0310",
+          "P0315"
+        ],
+        "q8": [
+          "P0319",
+          "P0304",
+          "P0305"
+        ],
+        "q9": -19.2
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3262340,
+          "answer": 4411200,
+          "parsed": 4411200.0,
+          "rel_error": 0.35215826676557316,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1175841,
+          "answer": 2287240,
+          "parsed": 2287240.0,
+          "rel_error": 0.9451949710887781,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0305",
+          "answer": "P0319",
+          "parsed": [
+            "P0319"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 5,
+          "answer": 6,
+          "parsed": 6.0,
+          "correct": false,
+          "abs_error": 1.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0305",
+          "answer": "P0318",
+          "parsed": [
+            "P0318"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 411410,
+          "answer": 314320,
+          "parsed": 314320.0,
+          "rel_error": -0.23599329136384628,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0301",
+            "P0305",
+            "P0306",
+            "P0307",
+            "P0313",
+            "P0314",
+            "P0316"
+          ],
+          "answer": [
+            "P0306",
+            "P0310",
+            "P0315"
+          ],
+          "parsed": [
+            "P0306",
+            "P0310",
+            "P0315"
+          ],
+          "correct": false,
+          "missing": [
+            "P0301",
+            "P0305",
+            "P0307",
+            "P0313",
+            "P0314",
+            "P0316"
+          ],
+          "extra": [
+            "P0310",
+            "P0315"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0319",
+            "P0304",
+            "P0305"
+          ],
+          "answer": [
+            "P0319",
+            "P0304",
+            "P0305"
+          ],
+          "parsed": [
+            "P0319",
+            "P0304",
+            "P0305"
+          ],
+          "correct": true
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 13.1,
+          "answer": -19.2,
+          "parsed": -19.2,
+          "abs_error": -32.3,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 16,
+      "repeat": 1,
+      "text": "{\"q1\": 3552960, \"q2\": 1865040, \"q3\": \"P0335\", \"q4\": 1, \"q5\": \"P0336\", \"q6\": 444450, \"q7\": [\"P0329\", \"P0339\"], \"q8\": [\"P0335\", \"P0325\", \"P0323\"], \"q9\": -19.3}",
+      "input_tokens": 2585,
+      "output_tokens": 121,
+      "seconds": 80.28909659999954,
+      "answers": {
+        "q1": 3552960,
+        "q2": 1865040,
+        "q3": "P0335",
+        "q4": 1,
+        "q5": "P0336",
+        "q6": 444450,
+        "q7": [
+          "P0329",
+          "P0339"
+        ],
+        "q8": [
+          "P0335",
+          "P0325",
+          "P0323"
+        ],
+        "q9": -19.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2729330,
+          "answer": 3552960,
+          "parsed": 3552960.0,
+          "rel_error": 0.3017700314729256,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 897394,
+          "answer": 1865040,
+          "parsed": 1865040.0,
+          "rel_error": 1.0782844547656882,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0339",
+          "answer": "P0335",
+          "parsed": [
+            "P0335"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 1,
+          "parsed": 1.0,
+          "correct": false,
+          "abs_error": -2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0324",
+          "answer": "P0336",
+          "parsed": [
+            "P0336"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 632780,
+          "answer": 444450,
+          "parsed": 444450.0,
+          "rel_error": -0.29762318657353265,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0321",
+            "P0324",
+            "P0329",
+            "P0331",
+            "P0332",
+            "P0334",
+            "P0335",
+            "P0339",
+            "P0340"
+          ],
+          "answer": [
+            "P0329",
+            "P0339"
+          ],
+          "parsed": [
+            "P0329",
+            "P0339"
+          ],
+          "correct": false,
+          "missing": [
+            "P0321",
+            "P0324",
+            "P0331",
+            "P0332",
+            "P0334",
+            "P0335",
+            "P0340"
+          ],
+          "extra": []
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0340",
+            "P0335",
+            "P0325"
+          ],
+          "answer": [
+            "P0335",
+            "P0325",
+            "P0323"
+          ],
+          "parsed": [
+            "P0335",
+            "P0325",
+            "P0323"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 12.8,
+          "answer": -19.3,
+          "parsed": -19.3,
+          "abs_error": -32.1,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 17,
+      "repeat": 1,
+      "text": "{\"q1\": 4233400, \"q2\": 1484100, \"q3\": \"P0356\", \"q4\": 4, \"q5\": \"P0359\", \"q6\": 2154800, \"q7\": [\"P0343\", \"P0349\", \"P0350\", \"P0353\", \"P0355\", \"P0357\", \"P0358\", \"P0359\", \"P0360\"], \"q8\": [\"P0344\", \"P0347\", \"P0348\"], \"q9\": -14.9}",
+      "input_tokens": 2631,
+      "output_tokens": 171,
+      "seconds": 87.83057109999936,
+      "answers": {
+        "q1": 4233400,
+        "q2": 1484100,
+        "q3": "P0356",
+        "q4": 4,
+        "q5": "P0359",
+        "q6": 2154800,
+        "q7": [
+          "P0343",
+          "P0349",
+          "P0350",
+          "P0353",
+          "P0355",
+          "P0357",
+          "P0358",
+          "P0359",
+          "P0360"
+        ],
+        "q8": [
+          "P0344",
+          "P0347",
+          "P0348"
+        ],
+        "q9": -14.9
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 4978490,
+          "answer": 4233400,
+          "parsed": 4233400.0,
+          "rel_error": -0.1496618452583012,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1821660,
+          "answer": 1484100,
+          "parsed": 1484100.0,
+          "rel_error": -0.1853035143769968,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0350",
+          "answer": "P0356",
+          "parsed": [
+            "P0356"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 1,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": false,
+          "abs_error": 3.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0354",
+          "answer": "P0359",
+          "parsed": [
+            "P0359"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 3112660,
+          "answer": 2154800,
+          "parsed": 2154800.0,
+          "rel_error": -0.3077303656679496,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0342",
+            "P0347",
+            "P0348",
+            "P0354",
+            "P0355",
+            "P0359"
+          ],
+          "answer": [
+            "P0343",
+            "P0349",
+            "P0350",
+            "P0353",
+            "P0355",
+            "P0357",
+            "P0358",
+            "P0359",
+            "P0360"
+          ],
+          "parsed": [
+            "P0343",
+            "P0349",
+            "P0350",
+            "P0353",
+            "P0355",
+            "P0357",
+            "P0358",
+            "P0359",
+            "P0360"
+          ],
+          "correct": false,
+          "missing": [
+            "P0342",
+            "P0347",
+            "P0348",
+            "P0354"
+          ],
+          "extra": [
+            "P0343",
+            "P0349",
+            "P0350",
+            "P0353",
+            "P0357",
+            "P0358",
+            "P0360"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0347",
+            "P0358",
+            "P0348"
+          ],
+          "answer": [
+            "P0344",
+            "P0347",
+            "P0348"
+          ],
+          "parsed": [
+            "P0344",
+            "P0347",
+            "P0348"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 24.8,
+          "answer": -14.9,
+          "parsed": -14.9,
+          "abs_error": -39.7,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 18,
+      "repeat": 1,
+      "text": "{\"q1\": 5494680, \"q2\": 1535132, \"q3\": \"P0365\", \"q4\": 2, \"q5\": \"P0378\", \"q6\": 897850, \"q7\": [\"P0363\", \"P0369\", \"P0374\"], \"q8\": [\"P0365\", \"P0366\", \"P0368\"], \"q9\": -11.2}",
+      "input_tokens": 2612,
+      "output_tokens": 128,
+      "seconds": 81.11723009999878,
+      "answers": {
+        "q1": 5494680,
+        "q2": 1535132,
+        "q3": "P0365",
+        "q4": 2,
+        "q5": "P0378",
+        "q6": 897850,
+        "q7": [
+          "P0363",
+          "P0369",
+          "P0374"
+        ],
+        "q8": [
+          "P0365",
+          "P0366",
+          "P0368"
+        ],
+        "q9": -11.2
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3864410,
+          "answer": 5494680,
+          "parsed": 5494680.0,
+          "rel_error": 0.421867762478619,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1530849,
+          "answer": 1535132,
+          "parsed": 1535132.0,
+          "rel_error": 0.0027977939039056108,
+          "correct": true
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0377",
+          "answer": "P0365",
+          "parsed": [
+            "P0365"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 2,
+          "parsed": 2.0,
+          "correct": false,
+          "abs_error": -2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0376",
+          "answer": "P0378",
+          "parsed": [
+            "P0378"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 1705160,
+          "answer": 897850,
+          "parsed": 897850.0,
+          "rel_error": -0.4734511717375496,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0362",
+            "P0368",
+            "P0373",
+            "P0374",
+            "P0375",
+            "P0377",
+            "P0380"
+          ],
+          "answer": [
+            "P0363",
+            "P0369",
+            "P0374"
+          ],
+          "parsed": [
+            "P0363",
+            "P0369",
+            "P0374"
+          ],
+          "correct": false,
+          "missing": [
+            "P0362",
+            "P0368",
+            "P0373",
+            "P0375",
+            "P0377",
+            "P0380"
+          ],
+          "extra": [
+            "P0363",
+            "P0369"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0368",
+            "P0371",
+            "P0366"
+          ],
+          "answer": [
+            "P0365",
+            "P0366",
+            "P0368"
+          ],
+          "parsed": [
+            "P0365",
+            "P0366",
+            "P0368"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -1.2,
+          "answer": -11.2,
+          "parsed": -11.2,
+          "abs_error": -10.0,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 19,
+      "repeat": 1,
+      "text": "{\"q1\": 2781930, \"q2\": 13437434, \"q3\": \"P0399\", \"q4\": 13, \"q5\": \"P0396\", \"q6\": 133560, \"q7\": [\"P0381\", \"P0385\", \"P0387\", \"P0390\", \"P0397\"], \"q8\": [\"P0399\", \"P0383\", \"P0389\"], \"q9\": -14.4}",
+      "input_tokens": 2562,
+      "output_tokens": 144,
+      "seconds": 82.36716530000012,
+      "answers": {
+        "q1": 2781930,
+        "q2": 13437434,
+        "q3": "P0399",
+        "q4": 13,
+        "q5": "P0396",
+        "q6": 133560,
+        "q7": [
+          "P0381",
+          "P0385",
+          "P0387",
+          "P0390",
+          "P0397"
+        ],
+        "q8": [
+          "P0399",
+          "P0383",
+          "P0389"
+        ],
+        "q9": -14.4
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3655990,
+          "answer": 2781930,
+          "parsed": 2781930.0,
+          "rel_error": -0.23907614626954668,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1368635,
+          "answer": 13437434,
+          "parsed": 13437434.0,
+          "rel_error": 8.81812828109759,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0382",
+          "answer": "P0399",
+          "parsed": [
+            "P0399"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 1,
+          "answer": 13,
+          "parsed": 13.0,
+          "correct": false,
+          "abs_error": 12.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0387",
+          "answer": "P0396",
+          "parsed": [
+            "P0396"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 176520,
+          "answer": 133560,
+          "parsed": 133560.0,
+          "rel_error": -0.2433718558803535,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0381",
+            "P0382",
+            "P0385",
+            "P0389",
+            "P0391",
+            "P0392",
+            "P0397",
+            "P0400"
+          ],
+          "answer": [
+            "P0381",
+            "P0385",
+            "P0387",
+            "P0390",
+            "P0397"
+          ],
+          "parsed": [
+            "P0381",
+            "P0385",
+            "P0387",
+            "P0390",
+            "P0397"
+          ],
+          "correct": false,
+          "missing": [
+            "P0382",
+            "P0389",
+            "P0391",
+            "P0392",
+            "P0400"
+          ],
+          "extra": [
+            "P0387",
+            "P0390"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0383",
+            "P0382",
+            "P0399"
+          ],
+          "answer": [
+            "P0399",
+            "P0383",
+            "P0389"
+          ],
+          "parsed": [
+            "P0399",
+            "P0383",
+            "P0389"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 6.7,
+          "answer": -14.4,
+          "parsed": -14.4,
+          "abs_error": -21.1,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 20,
+      "repeat": 1,
+      "text": "{\"q1\": 6134400, \"q2\": 3673440, \"q3\": \"P0404\", \"q4\": 12, \"q5\": \"P0405\", \"q6\": 648240, \"q7\": [\"P0403\", \"P0406\", \"P0407\", \"P0409\", \"P0410\", \"P0412\", \"P0413\", \"P0415\", \"P0416\", \"P0417\", \"P0418\", \"P0419\", \"P0420\"], \"q8\": [\"P0404\", \"P0406\", \"P0417\"], \"q9\": -15.5}",
+      "input_tokens": 2589,
+      "output_tokens": 199,
+      "seconds": 90.39808470000025,
+      "answers": {
+        "q1": 6134400,
+        "q2": 3673440,
+        "q3": "P0404",
+        "q4": 12,
+        "q5": "P0405",
+        "q6": 648240,
+        "q7": [
+          "P0403",
+          "P0406",
+          "P0407",
+          "P0409",
+          "P0410",
+          "P0412",
+          "P0413",
+          "P0415",
+          "P0416",
+          "P0417",
+          "P0418",
+          "P0419",
+          "P0420"
+        ],
+        "q8": [
+          "P0404",
+          "P0406",
+          "P0417"
+        ],
+        "q9": -15.5
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3124970,
+          "answer": 6134400,
+          "parsed": 6134400.0,
+          "rel_error": 0.9630268450577125,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 843425,
+          "answer": 3673440,
+          "parsed": 3673440.0,
+          "rel_error": 3.355384296173341,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0411",
+          "answer": "P0404",
+          "parsed": [
+            "P0404"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 12,
+          "parsed": 12.0,
+          "correct": false,
+          "abs_error": 8.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0405",
+          "answer": "P0405",
+          "parsed": [
+            "P0405"
+          ],
+          "correct": true
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 2046040,
+          "answer": 648240,
+          "parsed": 648240.0,
+          "rel_error": -0.6831733494946335,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0403",
+            "P0404",
+            "P0407",
+            "P0409",
+            "P0412",
+            "P0416",
+            "P0417"
+          ],
+          "answer": [
+            "P0403",
+            "P0406",
+            "P0407",
+            "P0409",
+            "P0410",
+            "P0412",
+            "P0413",
+            "P0415",
+            "P0416",
+            "P0417",
+            "P0418",
+            "P0419",
+            "P0420"
+          ],
+          "parsed": [
+            "P0403",
+            "P0406",
+            "P0407",
+            "P0409",
+            "P0410",
+            "P0412",
+            "P0413",
+            "P0415",
+            "P0416",
+            "P0417",
+            "P0418",
+            "P0419",
+            "P0420"
+          ],
+          "correct": false,
+          "missing": [
+            "P0404"
+          ],
+          "extra": [
+            "P0406",
+            "P0410",
+            "P0413",
+            "P0415",
+            "P0418",
+            "P0419",
+            "P0420"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0417",
+            "P0404",
+            "P0409"
+          ],
+          "answer": [
+            "P0404",
+            "P0406",
+            "P0417"
+          ],
+          "parsed": [
+            "P0404",
+            "P0406",
+            "P0417"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 9.8,
+          "answer": -15.5,
+          "parsed": -15.5,
+          "abs_error": -25.3,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 21,
+      "repeat": 1,
+      "text": "{\"q1\": 3541200, \"q2\": 2258382, \"q3\": \"P0429\", \"q4\": 5, \"q5\": \"P0438\", \"q6\": 149400, \"q7\": [\"P0427\", \"P0428\", \"P0430\", \"P0431\", \"P0433\", \"P0434\", \"P0439\", \"P0440\"], \"q8\": [\"P0429\", \"P0424\", \"P0425\"], \"q9\": -12.6}",
+      "input_tokens": 2608,
+      "output_tokens": 163,
+      "seconds": 87.35212140000112,
+      "answers": {
+        "q1": 3541200,
+        "q2": 2258382,
+        "q3": "P0429",
+        "q4": 5,
+        "q5": "P0438",
+        "q6": 149400,
+        "q7": [
+          "P0427",
+          "P0428",
+          "P0430",
+          "P0431",
+          "P0433",
+          "P0434",
+          "P0439",
+          "P0440"
+        ],
+        "q8": [
+          "P0429",
+          "P0424",
+          "P0425"
+        ],
+        "q9": -12.6
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2562710,
+          "answer": 3541200,
+          "parsed": 3541200.0,
+          "rel_error": 0.38181846560867205,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1063643,
+          "answer": 2258382,
+          "parsed": 2258382.0,
+          "rel_error": 1.1232518805651897,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0432",
+          "answer": "P0429",
+          "parsed": [
+            "P0429"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 2,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": false,
+          "abs_error": 3.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0426",
+          "answer": "P0438",
+          "parsed": [
+            "P0438"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 339280,
+          "answer": 149400,
+          "parsed": 149400.0,
+          "rel_error": -0.5596557415703843,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0423",
+            "P0425",
+            "P0427",
+            "P0436",
+            "P0439"
+          ],
+          "answer": [
+            "P0427",
+            "P0428",
+            "P0430",
+            "P0431",
+            "P0433",
+            "P0434",
+            "P0439",
+            "P0440"
+          ],
+          "parsed": [
+            "P0427",
+            "P0428",
+            "P0430",
+            "P0431",
+            "P0433",
+            "P0434",
+            "P0439",
+            "P0440"
+          ],
+          "correct": false,
+          "missing": [
+            "P0423",
+            "P0425",
+            "P0436"
+          ],
+          "extra": [
+            "P0428",
+            "P0430",
+            "P0431",
+            "P0433",
+            "P0434",
+            "P0440"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0421",
+            "P0425",
+            "P0437"
+          ],
+          "answer": [
+            "P0429",
+            "P0424",
+            "P0425"
+          ],
+          "parsed": [
+            "P0429",
+            "P0424",
+            "P0425"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 7.9,
+          "answer": -12.6,
+          "parsed": -12.6,
+          "abs_error": -20.5,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 22,
+      "repeat": 1,
+      "text": "{\"q1\": 5257460, \"q2\": 1752551, \"q3\": \"P0451\", \"q4\": 5, \"q5\": \"P0456\", \"q6\": 1147200, \"q7\": [\"P0443\", \"P0449\", \"P0450\", \"P0459\"], \"q8\": [\"P0451\", \"P0441\", \"P0446\"], \"q9\": -11.4}",
+      "input_tokens": 2626,
+      "output_tokens": 136,
+      "seconds": 83.38562009999987,
+      "answers": {
+        "q1": 5257460,
+        "q2": 1752551,
+        "q3": "P0451",
+        "q4": 5,
+        "q5": "P0456",
+        "q6": 1147200,
+        "q7": [
+          "P0443",
+          "P0449",
+          "P0450",
+          "P0459"
+        ],
+        "q8": [
+          "P0451",
+          "P0441",
+          "P0446"
+        ],
+        "q9": -11.4
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2990280,
+          "answer": 5257460,
+          "parsed": 5257460.0,
+          "rel_error": 0.7581831801704189,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1047805,
+          "answer": 1752551,
+          "parsed": 1752551.0,
+          "rel_error": 0.6725927057038285,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0442",
+          "answer": "P0451",
+          "parsed": [
+            "P0451"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 2,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": false,
+          "abs_error": 3.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0446",
+          "answer": "P0456",
+          "parsed": [
+            "P0456"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 1262530,
+          "answer": 1147200,
+          "parsed": 1147200.0,
+          "rel_error": -0.09134832439625197,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0442",
+            "P0443",
+            "P0447",
+            "P0451",
+            "P0455",
+            "P0457",
+            "P0460"
+          ],
+          "answer": [
+            "P0443",
+            "P0449",
+            "P0450",
+            "P0459"
+          ],
+          "parsed": [
+            "P0443",
+            "P0449",
+            "P0450",
+            "P0459"
+          ],
+          "correct": false,
+          "missing": [
+            "P0442",
+            "P0447",
+            "P0451",
+            "P0455",
+            "P0457",
+            "P0460"
+          ],
+          "extra": [
+            "P0449",
+            "P0450",
+            "P0459"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0451",
+            "P0442",
+            "P0452"
+          ],
+          "answer": [
+            "P0451",
+            "P0441",
+            "P0446"
+          ],
+          "parsed": [
+            "P0451",
+            "P0441",
+            "P0446"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 0.4,
+          "answer": -11.4,
+          "parsed": -11.4,
+          "abs_error": -11.8,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 23,
+      "repeat": 1,
+      "text": "{\"q1\": 3446660, \"q2\": 1599523, \"q3\": \"P0470\", \"q4\": 4, \"q5\": \"P0477\", \"q6\": 142320, \"q7\": [\"P0461\", \"P0462\", \"P0469\"], \"q8\": [\"P0470\", \"P0462\", \"P0468\"], \"q9\": -10.6}",
+      "input_tokens": 2624,
+      "output_tokens": 128,
+      "seconds": 81.71326090000002,
+      "answers": {
+        "q1": 3446660,
+        "q2": 1599523,
+        "q3": "P0470",
+        "q4": 4,
+        "q5": "P0477",
+        "q6": 142320,
+        "q7": [
+          "P0461",
+          "P0462",
+          "P0469"
+        ],
+        "q8": [
+          "P0470",
+          "P0462",
+          "P0468"
+        ],
+        "q9": -10.6
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2792950,
+          "answer": 3446660,
+          "parsed": 3446660.0,
+          "rel_error": 0.2340571796845629,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1057167,
+          "answer": 1599523,
+          "parsed": 1599523.0,
+          "rel_error": 0.5130277430150582,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0472",
+          "answer": "P0470",
+          "parsed": [
+            "P0470"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": false,
+          "abs_error": 1.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0469",
+          "answer": "P0477",
+          "parsed": [
+            "P0477"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 480780,
+          "answer": 142320,
+          "parsed": 142320.0,
+          "rel_error": -0.7039810308249095,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0462",
+            "P0463",
+            "P0465",
+            "P0471",
+            "P0472",
+            "P0473",
+            "P0474",
+            "P0478",
+            "P0479"
+          ],
+          "answer": [
+            "P0461",
+            "P0462",
+            "P0469"
+          ],
+          "parsed": [
+            "P0461",
+            "P0462",
+            "P0469"
+          ],
+          "correct": false,
+          "missing": [
+            "P0463",
+            "P0465",
+            "P0471",
+            "P0472",
+            "P0473",
+            "P0474",
+            "P0478",
+            "P0479"
+          ],
+          "extra": [
+            "P0461",
+            "P0469"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0470",
+            "P0468",
+            "P0463"
+          ],
+          "answer": [
+            "P0470",
+            "P0462",
+            "P0468"
+          ],
+          "parsed": [
+            "P0470",
+            "P0462",
+            "P0468"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 3.7,
+          "answer": -10.6,
+          "parsed": -10.6,
+          "abs_error": -14.3,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 24,
+      "repeat": 1,
+      "text": "{\"q1\": 5274140, \"q2\": 1902314, \"q3\": \"P0495\", \"q4\": 3, \"q5\": \"P0497\", \"q6\": 1687220, \"q7\": [\"P0481\", \"P0483\", \"P0485\", \"P0487\", \"P0489\", \"P0491\", \"P0493\", \"P0495\", \"P0497\", \"P0499\"], \"q8\": [\"P0495\", \"P0483\", \"P0492\"], \"q9\": -12.3}",
+      "input_tokens": 2603,
+      "output_tokens": 178,
+      "seconds": 89.99742379999952,
+      "answers": {
+        "q1": 5274140,
+        "q2": 1902314,
+        "q3": "P0495",
+        "q4": 3,
+        "q5": "P0497",
+        "q6": 1687220,
+        "q7": [
+          "P0481",
+          "P0483",
+          "P0485",
+          "P0487",
+          "P0489",
+          "P0491",
+          "P0493",
+          "P0495",
+          "P0497",
+          "P0499"
+        ],
+        "q8": [
+          "P0495",
+          "P0483",
+          "P0492"
+        ],
+        "q9": -12.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3224930,
+          "answer": 5274140,
+          "parsed": 5274140.0,
+          "rel_error": 0.6354277457185117,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1224275,
+          "answer": 1902314,
+          "parsed": 1902314.0,
+          "rel_error": 0.5538290008372302,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0499",
+          "answer": "P0495",
+          "parsed": [
+            "P0495"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 3,
+          "parsed": 3.0,
+          "correct": true,
+          "abs_error": 0.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0491",
+          "answer": "P0497",
+          "parsed": [
+            "P0497"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 1834650,
+          "answer": 1687220,
+          "parsed": 1687220.0,
+          "rel_error": -0.08035865151391273,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0481",
+            "P0483",
+            "P0488",
+            "P0491",
+            "P0492",
+            "P0494"
+          ],
+          "answer": [
+            "P0481",
+            "P0483",
+            "P0485",
+            "P0487",
+            "P0489",
+            "P0491",
+            "P0493",
+            "P0495",
+            "P0497",
+            "P0499"
+          ],
+          "parsed": [
+            "P0481",
+            "P0483",
+            "P0485",
+            "P0487",
+            "P0489",
+            "P0491",
+            "P0493",
+            "P0495",
+            "P0497",
+            "P0499"
+          ],
+          "correct": false,
+          "missing": [
+            "P0488",
+            "P0492",
+            "P0494"
+          ],
+          "extra": [
+            "P0485",
+            "P0487",
+            "P0489",
+            "P0493",
+            "P0495",
+            "P0497",
+            "P0499"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0495",
+            "P0483",
+            "P0492"
+          ],
+          "answer": [
+            "P0495",
+            "P0483",
+            "P0492"
+          ],
+          "parsed": [
+            "P0495",
+            "P0483",
+            "P0492"
+          ],
+          "correct": true
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -7.7,
+          "answer": -12.3,
+          "parsed": -12.3,
+          "abs_error": -4.6,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 25,
+      "repeat": 1,
+      "text": "{\"q1\": 6686250, \"q2\": 3948520, \"q3\": \"P0515\", \"q4\": 11, \"q5\": \"P0518\", \"q6\": 2799490, \"q7\": [\"P0509\", \"P0511\", \"P0519\"], \"q8\": [\"P0509\", \"P0515\", \"P0503\"], \"q9\": -14.3}",
+      "input_tokens": 2593,
+      "output_tokens": 130,
+      "seconds": 85.24219919999996,
+      "answers": {
+        "q1": 6686250,
+        "q2": 3948520,
+        "q3": "P0515",
+        "q4": 11,
+        "q5": "P0518",
+        "q6": 2799490,
+        "q7": [
+          "P0509",
+          "P0511",
+          "P0519"
+        ],
+        "q8": [
+          "P0509",
+          "P0515",
+          "P0503"
+        ],
+        "q9": -14.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 5942950,
+          "answer": 6686250,
+          "parsed": 6686250.0,
+          "rel_error": 0.12507256497194155,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1216932,
+          "answer": 3948520,
+          "parsed": 3948520.0,
+          "rel_error": 2.24465130344177,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0506",
+          "answer": "P0515",
+          "parsed": [
+            "P0515"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 8,
+          "answer": 11,
+          "parsed": 11.0,
+          "correct": false,
+          "abs_error": 3.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0517",
+          "answer": "P0518",
+          "parsed": [
+            "P0518"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 3649070,
+          "answer": 2799490,
+          "parsed": 2799490.0,
+          "rel_error": -0.23282096534185423,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0508",
+            "P0511",
+            "P0514",
+            "P0517",
+            "P0519"
+          ],
+          "answer": [
+            "P0509",
+            "P0511",
+            "P0519"
+          ],
+          "parsed": [
+            "P0509",
+            "P0511",
+            "P0519"
+          ],
+          "correct": false,
+          "missing": [
+            "P0508",
+            "P0514",
+            "P0517"
+          ],
+          "extra": [
+            "P0509"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0515",
+            "P0509",
+            "P0517"
+          ],
+          "answer": [
+            "P0509",
+            "P0515",
+            "P0503"
+          ],
+          "parsed": [
+            "P0509",
+            "P0515",
+            "P0503"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 6.5,
+          "answer": -14.3,
+          "parsed": -14.3,
+          "abs_error": -20.8,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 26,
+      "repeat": 1,
+      "text": "{\"q1\": 4273300, \"q2\": 2211246, \"q3\": \"P0539\", \"q4\": 5, \"q5\": \"P0540\", \"q6\": 130600, \"q7\": [\"P0521\", \"P0530\"], \"q8\": [\"P0530\", \"P0526\", \"P0539\"], \"q9\": -17.8}",
+      "input_tokens": 2600,
+      "output_tokens": 121,
+      "seconds": 81.90114340000036,
+      "answers": {
+        "q1": 4273300,
+        "q2": 2211246,
+        "q3": "P0539",
+        "q4": 5,
+        "q5": "P0540",
+        "q6": 130600,
+        "q7": [
+          "P0521",
+          "P0530"
+        ],
+        "q8": [
+          "P0530",
+          "P0526",
+          "P0539"
+        ],
+        "q9": -17.8
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3532060,
+          "answer": 4273300,
+          "parsed": 4273300.0,
+          "rel_error": 0.20986053464550433,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1225394,
+          "answer": 2211246,
+          "parsed": 2211246.0,
+          "rel_error": 0.8045183834750292,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0538",
+          "answer": "P0539",
+          "parsed": [
+            "P0539"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 5,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": true,
+          "abs_error": 0.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0537",
+          "answer": "P0540",
+          "parsed": [
+            "P0540"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 168620,
+          "answer": 130600,
+          "parsed": 130600.0,
+          "rel_error": -0.2254774048155616,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0522",
+            "P0528",
+            "P0531",
+            "P0532",
+            "P0534",
+            "P0536"
+          ],
+          "answer": [
+            "P0521",
+            "P0530"
+          ],
+          "parsed": [
+            "P0521",
+            "P0530"
+          ],
+          "correct": false,
+          "missing": [
+            "P0522",
+            "P0528",
+            "P0531",
+            "P0532",
+            "P0534",
+            "P0536"
+          ],
+          "extra": [
+            "P0521",
+            "P0530"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0526",
+            "P0530",
+            "P0539"
+          ],
+          "answer": [
+            "P0530",
+            "P0526",
+            "P0539"
+          ],
+          "parsed": [
+            "P0530",
+            "P0526",
+            "P0539"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 9.9,
+          "answer": -17.8,
+          "parsed": -17.8,
+          "abs_error": -27.7,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 27,
+      "repeat": 1,
+      "text": "{\n  \"q1\": 3630640,\n  \"q2\": 2414720,\n  \"q3\": \"P0558\",\n  \"q4\": 4,\n  \"q5\": \"P0556\",\n  \"q6\": 108250,\n  \"q7\": [\"P0543\", \"P0546\", \"P0549\", \"P0550\", \"P0554\", \"P0559\", \"P0560\"],\n  \"q8\": [\"P0558\", \"P0548\", \"P0555\"],\n  \"q9\": -15.6\n}",
+      "input_tokens": 2570,
+      "output_tokens": 167,
+      "seconds": 88.62291899999946,
+      "answers": {
+        "q1": 3630640,
+        "q2": 2414720,
+        "q3": "P0558",
+        "q4": 4,
+        "q5": "P0556",
+        "q6": 108250,
+        "q7": [
+          "P0543",
+          "P0546",
+          "P0549",
+          "P0550",
+          "P0554",
+          "P0559",
+          "P0560"
+        ],
+        "q8": [
+          "P0558",
+          "P0548",
+          "P0555"
+        ],
+        "q9": -15.6
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3494110,
+          "answer": 3630640,
+          "parsed": 3630640.0,
+          "rel_error": 0.03907432794044836,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1442902,
+          "answer": 2414720,
+          "parsed": 2414720.0,
+          "rel_error": 0.6735162887015196,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0548",
+          "answer": "P0558",
+          "parsed": [
+            "P0558"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": true,
+          "abs_error": 0.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0547",
+          "answer": "P0556",
+          "parsed": [
+            "P0556"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 121540,
+          "answer": 108250,
+          "parsed": 108250.0,
+          "rel_error": -0.1093467171301629,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0545",
+            "P0546",
+            "P0547",
+            "P0550",
+            "P0551",
+            "P0554",
+            "P0556"
+          ],
+          "answer": [
+            "P0543",
+            "P0546",
+            "P0549",
+            "P0550",
+            "P0554",
+            "P0559",
+            "P0560"
+          ],
+          "parsed": [
+            "P0543",
+            "P0546",
+            "P0549",
+            "P0550",
+            "P0554",
+            "P0559",
+            "P0560"
+          ],
+          "correct": false,
+          "missing": [
+            "P0545",
+            "P0547",
+            "P0551",
+            "P0556"
+          ],
+          "extra": [
+            "P0543",
+            "P0549",
+            "P0559",
+            "P0560"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0555",
+            "P0558",
+            "P0557"
+          ],
+          "answer": [
+            "P0558",
+            "P0548",
+            "P0555"
+          ],
+          "parsed": [
+            "P0558",
+            "P0548",
+            "P0555"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 2.9,
+          "answer": -15.6,
+          "parsed": -15.6,
+          "abs_error": -18.5,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 28,
+      "repeat": 1,
+      "text": "{\"q1\": 5569600, \"q2\": 1973600, \"q3\": \"P0577\", \"q4\": 6, \"q5\": \"P0576\", \"q6\": 128200, \"q7\": [\"P0564\", \"P0566\", \"P0570\"], \"q8\": [\"P0577\", \"P0573\", \"P0579\"], \"q9\": -10.4}",
+      "input_tokens": 2599,
+      "output_tokens": 128,
+      "seconds": 81.92452880000019,
+      "answers": {
+        "q1": 5569600,
+        "q2": 1973600,
+        "q3": "P0577",
+        "q4": 6,
+        "q5": "P0576",
+        "q6": 128200,
+        "q7": [
+          "P0564",
+          "P0566",
+          "P0570"
+        ],
+        "q8": [
+          "P0577",
+          "P0573",
+          "P0579"
+        ],
+        "q9": -10.4
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3165100,
+          "answer": 5569600,
+          "parsed": 5569600.0,
+          "rel_error": 0.7596916369151053,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1104028,
+          "answer": 1973600,
+          "parsed": 1973600.0,
+          "rel_error": 0.7876358208306311,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0576",
+          "answer": "P0577",
+          "parsed": [
+            "P0577"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 6,
+          "parsed": 6.0,
+          "correct": false,
+          "abs_error": 2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0566",
+          "answer": "P0576",
+          "parsed": [
+            "P0576"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 271230,
+          "answer": 128200,
+          "parsed": 128200.0,
+          "rel_error": -0.5273384212660841,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0562",
+            "P0568",
+            "P0569",
+            "P0571",
+            "P0573",
+            "P0574",
+            "P0575",
+            "P0577",
+            "P0578"
+          ],
+          "answer": [
+            "P0564",
+            "P0566",
+            "P0570"
+          ],
+          "parsed": [
+            "P0564",
+            "P0566",
+            "P0570"
+          ],
+          "correct": false,
+          "missing": [
+            "P0562",
+            "P0568",
+            "P0569",
+            "P0571",
+            "P0573",
+            "P0574",
+            "P0575",
+            "P0577",
+            "P0578"
+          ],
+          "extra": [
+            "P0564",
+            "P0566",
+            "P0570"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0577",
+            "P0579",
+            "P0573"
+          ],
+          "answer": [
+            "P0577",
+            "P0573",
+            "P0579"
+          ],
+          "parsed": [
+            "P0577",
+            "P0573",
+            "P0579"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 5.8,
+          "answer": -10.4,
+          "parsed": -10.4,
+          "abs_error": -16.2,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 29,
+      "repeat": 1,
+      "text": "{\"q1\": 3421160, \"q2\": 1587480, \"q3\": \"P0584\", \"q4\": 12, \"q5\": \"P0593\", \"q6\": 193620, \"q7\": [\"P0589\", \"P0598\"], \"q8\": [\"P0588\", \"P0592\", \"P0585\"], \"q9\": -10.5}",
+      "input_tokens": 2582,
+      "output_tokens": 122,
+      "seconds": 78.44625479999922,
+      "answers": {
+        "q1": 3421160,
+        "q2": 1587480,
+        "q3": "P0584",
+        "q4": 12,
+        "q5": "P0593",
+        "q6": 193620,
+        "q7": [
+          "P0589",
+          "P0598"
+        ],
+        "q8": [
+          "P0588",
+          "P0592",
+          "P0585"
+        ],
+        "q9": -10.5
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 4278650,
+          "answer": 3421160,
+          "parsed": 3421160.0,
+          "rel_error": -0.20041134469984692,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1608485,
+          "answer": 1587480,
+          "parsed": 1587480.0,
+          "rel_error": -0.013058872168531258,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0596",
+          "answer": "P0584",
+          "parsed": [
+            "P0584"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 12,
+          "parsed": 12.0,
+          "correct": false,
+          "abs_error": 8.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0581",
+          "answer": "P0593",
+          "parsed": [
+            "P0593"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 454720,
+          "answer": 193620,
+          "parsed": 193620.0,
+          "rel_error": -0.5741995073891626,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0589",
+            "P0590",
+            "P0594",
+            "P0595"
+          ],
+          "answer": [
+            "P0589",
+            "P0598"
+          ],
+          "parsed": [
+            "P0589",
+            "P0598"
+          ],
+          "correct": false,
+          "missing": [
+            "P0590",
+            "P0594",
+            "P0595"
+          ],
+          "extra": [
+            "P0598"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0592",
+            "P0594",
+            "P0595"
+          ],
+          "answer": [
+            "P0588",
+            "P0592",
+            "P0585"
+          ],
+          "parsed": [
+            "P0588",
+            "P0592",
+            "P0585"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 7.8,
+          "answer": -10.5,
+          "parsed": -10.5,
+          "abs_error": -18.3,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 30,
+      "repeat": 1,
+      "text": "{\"q1\": 2925400, \"q2\": 1340400, \"q3\": \"P0616\", \"q4\": 4, \"q5\": \"P0617\", \"q6\": 180600, \"q7\": [\"P0604\", \"P0610\", \"P0619\"], \"q8\": [\"P0616\", \"P0608\", \"P0612\"], \"q9\": -12.5}",
+      "input_tokens": 2588,
+      "output_tokens": 128,
+      "seconds": 80.84883789999913,
+      "answers": {
+        "q1": 2925400,
+        "q2": 1340400,
+        "q3": "P0616",
+        "q4": 4,
+        "q5": "P0617",
+        "q6": 180600,
+        "q7": [
+          "P0604",
+          "P0610",
+          "P0619"
+        ],
+        "q8": [
+          "P0616",
+          "P0608",
+          "P0612"
+        ],
+        "q9": -12.5
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3204160,
+          "answer": 2925400,
+          "parsed": 2925400.0,
+          "rel_error": -0.08699940077898731,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1016725,
+          "answer": 1340400,
+          "parsed": 1340400.0,
+          "rel_error": 0.31835058644176156,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0616",
+          "answer": "P0616",
+          "parsed": [
+            "P0616"
+          ],
+          "correct": true
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 2,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": false,
+          "abs_error": 2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0603",
+          "answer": "P0617",
+          "parsed": [
+            "P0617"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 306430,
+          "answer": 180600,
+          "parsed": 180600.0,
+          "rel_error": -0.4106321182651829,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0601",
+            "P0606",
+            "P0607",
+            "P0608",
+            "P0610",
+            "P0614",
+            "P0615",
+            "P0617"
+          ],
+          "answer": [
+            "P0604",
+            "P0610",
+            "P0619"
+          ],
+          "parsed": [
+            "P0604",
+            "P0610",
+            "P0619"
+          ],
+          "correct": false,
+          "missing": [
+            "P0601",
+            "P0606",
+            "P0607",
+            "P0608",
+            "P0614",
+            "P0615",
+            "P0617"
+          ],
+          "extra": [
+            "P0604",
+            "P0619"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0618",
+            "P0616",
+            "P0612"
+          ],
+          "answer": [
+            "P0616",
+            "P0608",
+            "P0612"
+          ],
+          "parsed": [
+            "P0616",
+            "P0608",
+            "P0612"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 3.9,
+          "answer": -12.5,
+          "parsed": -12.5,
+          "abs_error": -16.4,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 31,
+      "repeat": 1,
+      "text": "{\"q1\": 3155960, \"q2\": 1122114, \"q3\": \"P0638\", \"q4\": 4, \"q5\": \"P0636\", \"q6\": 336300, \"q7\": [\"P0621\", \"P0635\"], \"q8\": [\"P0638\", \"P0621\", \"P0639\"], \"q9\": -12.9}",
+      "input_tokens": 2618,
+      "output_tokens": 121,
+      "seconds": 80.5811432999999,
+      "answers": {
+        "q1": 3155960,
+        "q2": 1122114,
+        "q3": "P0638",
+        "q4": 4,
+        "q5": "P0636",
+        "q6": 336300,
+        "q7": [
+          "P0621",
+          "P0635"
+        ],
+        "q8": [
+          "P0638",
+          "P0621",
+          "P0639"
+        ],
+        "q9": -12.9
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3044630,
+          "answer": 3155960,
+          "parsed": 3155960.0,
+          "rel_error": 0.03656601951632875,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1067024,
+          "answer": 1122114,
+          "parsed": 1122114.0,
+          "rel_error": 0.05162957909100451,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0637",
+          "answer": "P0638",
+          "parsed": [
+            "P0638"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 6,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": false,
+          "abs_error": -2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0623",
+          "answer": "P0636",
+          "parsed": [
+            "P0636"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 776530,
+          "answer": 336300,
+          "parsed": 336300.0,
+          "rel_error": -0.5669195008563739,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0622",
+            "P0626",
+            "P0630",
+            "P0637",
+            "P0639"
+          ],
+          "answer": [
+            "P0621",
+            "P0635"
+          ],
+          "parsed": [
+            "P0621",
+            "P0635"
+          ],
+          "correct": false,
+          "missing": [
+            "P0622",
+            "P0626",
+            "P0630",
+            "P0637",
+            "P0639"
+          ],
+          "extra": [
+            "P0621",
+            "P0635"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0638",
+            "P0627",
+            "P0621"
+          ],
+          "answer": [
+            "P0638",
+            "P0621",
+            "P0639"
+          ],
+          "parsed": [
+            "P0638",
+            "P0621",
+            "P0639"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 7.6,
+          "answer": -12.9,
+          "parsed": -12.9,
+          "abs_error": -20.5,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 32,
+      "repeat": 1,
+      "text": "{\"q1\": 4587400, \"q2\": 11776900, \"q3\": \"P0656\", \"q4\": 3, \"q5\": \"P0656\", \"q6\": 129620, \"q7\": [\"P0645\", \"P0654\"], \"q8\": [\"P0642\", \"P0649\", \"P0656\"], \"q9\": -11.1}",
+      "input_tokens": 2590,
+      "output_tokens": 122,
+      "seconds": 79.10422769999968,
+      "answers": {
+        "q1": 4587400,
+        "q2": 11776900,
+        "q3": "P0656",
+        "q4": 3,
+        "q5": "P0656",
+        "q6": 129620,
+        "q7": [
+          "P0645",
+          "P0654"
+        ],
+        "q8": [
+          "P0642",
+          "P0649",
+          "P0656"
+        ],
+        "q9": -11.1
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3267730,
+          "answer": 4587400,
+          "parsed": 4587400.0,
+          "rel_error": 0.4038491552239628,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1002914,
+          "answer": 11776900,
+          "parsed": 11776900.0,
+          "rel_error": 10.74268182516148,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0658",
+          "answer": "P0656",
+          "parsed": [
+            "P0656"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 2,
+          "answer": 3,
+          "parsed": 3.0,
+          "correct": false,
+          "abs_error": 1.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0645",
+          "answer": "P0656",
+          "parsed": [
+            "P0656"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 163970,
+          "answer": 129620,
+          "parsed": 129620.0,
+          "rel_error": -0.20948954076965298,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0648",
+            "P0655",
+            "P0656"
+          ],
+          "answer": [
+            "P0645",
+            "P0654"
+          ],
+          "parsed": [
+            "P0645",
+            "P0654"
+          ],
+          "correct": false,
+          "missing": [
+            "P0648",
+            "P0655",
+            "P0656"
+          ],
+          "extra": [
+            "P0645",
+            "P0654"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0642",
+            "P0649",
+            "P0646"
+          ],
+          "answer": [
+            "P0642",
+            "P0649",
+            "P0656"
+          ],
+          "parsed": [
+            "P0642",
+            "P0649",
+            "P0656"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -4.6,
+          "answer": -11.1,
+          "parsed": -11.1,
+          "abs_error": -6.5,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 33,
+      "repeat": 1,
+      "text": "{\"q1\": 2674200, \"q2\": 1229484, \"q3\": \"P0671\", \"q4\": 6, \"q5\": \"P0675\", \"q6\": 643740, \"q7\": [\"P0663\", \"P0679\"], \"q8\": [\"P0669\", \"P0671\", \"P0668\"], \"q9\": -13.6}",
+      "input_tokens": 2594,
+      "output_tokens": 121,
+      "seconds": 80.59325500000159,
+      "answers": {
+        "q1": 2674200,
+        "q2": 1229484,
+        "q3": "P0671",
+        "q4": 6,
+        "q5": "P0675",
+        "q6": 643740,
+        "q7": [
+          "P0663",
+          "P0679"
+        ],
+        "q8": [
+          "P0669",
+          "P0671",
+          "P0668"
+        ],
+        "q9": -13.6
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2254220,
+          "answer": 2674200,
+          "parsed": 2674200.0,
+          "rel_error": 0.18630834612415825,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 672586,
+          "answer": 1229484,
+          "parsed": 1229484.0,
+          "rel_error": 0.8279952303497248,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0662",
+          "answer": "P0671",
+          "parsed": [
+            "P0671"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 6,
+          "parsed": 6.0,
+          "correct": false,
+          "abs_error": 2.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0675",
+          "answer": "P0675",
+          "parsed": [
+            "P0675"
+          ],
+          "correct": true
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 486580,
+          "answer": 643740,
+          "parsed": 643740.0,
+          "rel_error": 0.3229890254428871,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0661",
+            "P0663",
+            "P0664",
+            "P0665",
+            "P0668",
+            "P0671",
+            "P0672",
+            "P0674",
+            "P0675",
+            "P0676",
+            "P0679",
+            "P0680"
+          ],
+          "answer": [
+            "P0663",
+            "P0679"
+          ],
+          "parsed": [
+            "P0663",
+            "P0679"
+          ],
+          "correct": false,
+          "missing": [
+            "P0661",
+            "P0664",
+            "P0665",
+            "P0668",
+            "P0671",
+            "P0672",
+            "P0674",
+            "P0675",
+            "P0676",
+            "P0680"
+          ],
+          "extra": []
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0671",
+            "P0669",
+            "P0675"
+          ],
+          "answer": [
+            "P0669",
+            "P0671",
+            "P0668"
+          ],
+          "parsed": [
+            "P0669",
+            "P0671",
+            "P0668"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 1.4,
+          "answer": -13.6,
+          "parsed": -13.6,
+          "abs_error": -15.0,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 34,
+      "repeat": 1,
+      "text": "{\"q1\": 4179180, \"q2\": 1396450, \"q3\": \"P0694\", \"q4\": 4, \"q5\": \"P0695\", \"q6\": 1862380, \"q7\": [\"P0685\", \"P0689\"], \"q8\": [\"P0684\", \"P0683\", \"P0696\"], \"q9\": -13.7}",
+      "input_tokens": 2586,
+      "output_tokens": 122,
+      "seconds": 80.63221730000078,
+      "answers": {
+        "q1": 4179180,
+        "q2": 1396450,
+        "q3": "P0694",
+        "q4": 4,
+        "q5": "P0695",
+        "q6": 1862380,
+        "q7": [
+          "P0685",
+          "P0689"
+        ],
+        "q8": [
+          "P0684",
+          "P0683",
+          "P0696"
+        ],
+        "q9": -13.7
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3490520,
+          "answer": 4179180,
+          "parsed": 4179180.0,
+          "rel_error": 0.19729438593676588,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1178351,
+          "answer": 1396450,
+          "parsed": 1396450.0,
+          "rel_error": 0.18508831409316917,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0692",
+          "answer": "P0694",
+          "parsed": [
+            "P0694"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 4,
+          "parsed": 4.0,
+          "correct": true,
+          "abs_error": 0.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0689",
+          "answer": "P0695",
+          "parsed": [
+            "P0695"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 2040920,
+          "answer": 1862380,
+          "parsed": 1862380.0,
+          "rel_error": -0.0874801560080748,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0681",
+            "P0683",
+            "P0684",
+            "P0686",
+            "P0687",
+            "P0688",
+            "P0690",
+            "P0697",
+            "P0698"
+          ],
+          "answer": [
+            "P0685",
+            "P0689"
+          ],
+          "parsed": [
+            "P0685",
+            "P0689"
+          ],
+          "correct": false,
+          "missing": [
+            "P0681",
+            "P0683",
+            "P0684",
+            "P0686",
+            "P0687",
+            "P0688",
+            "P0690",
+            "P0697",
+            "P0698"
+          ],
+          "extra": [
+            "P0685",
+            "P0689"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0684",
+            "P0696",
+            "P0694"
+          ],
+          "answer": [
+            "P0684",
+            "P0683",
+            "P0696"
+          ],
+          "parsed": [
+            "P0684",
+            "P0683",
+            "P0696"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 6.7,
+          "answer": -13.7,
+          "parsed": -13.7,
+          "abs_error": -20.4,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 35,
+      "repeat": 1,
+      "text": "{\"q1\": 3559540, \"q2\": 1228280, \"q3\": \"P0710\", \"q4\": 5, \"q5\": \"P0715\", \"q6\": 223560, \"q7\": [\"P0703\", \"P0719\", \"P0720\"], \"q8\": [\"P0710\", \"P0703\", \"P0709\"], \"q9\": -10.3}",
+      "input_tokens": 2619,
+      "output_tokens": 128,
+      "seconds": 81.89556840000114,
+      "answers": {
+        "q1": 3559540,
+        "q2": 1228280,
+        "q3": "P0710",
+        "q4": 5,
+        "q5": "P0715",
+        "q6": 223560,
+        "q7": [
+          "P0703",
+          "P0719",
+          "P0720"
+        ],
+        "q8": [
+          "P0710",
+          "P0703",
+          "P0709"
+        ],
+        "q9": -10.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2496940,
+          "answer": 3559540,
+          "parsed": 3559540.0,
+          "rel_error": 0.4255608865251067,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 877278,
+          "answer": 1228280,
+          "parsed": 1228280.0,
+          "rel_error": 0.4001035019685892,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0706",
+          "answer": "P0710",
+          "parsed": [
+            "P0710"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 6,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": false,
+          "abs_error": -1.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0713",
+          "answer": "P0715",
+          "parsed": [
+            "P0715"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 541390,
+          "answer": 223560,
+          "parsed": 223560.0,
+          "rel_error": -0.5870629306045549,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0703",
+            "P0704",
+            "P0706",
+            "P0709",
+            "P0713",
+            "P0714"
+          ],
+          "answer": [
+            "P0703",
+            "P0719",
+            "P0720"
+          ],
+          "parsed": [
+            "P0703",
+            "P0719",
+            "P0720"
+          ],
+          "correct": false,
+          "missing": [
+            "P0704",
+            "P0706",
+            "P0709",
+            "P0713",
+            "P0714"
+          ],
+          "extra": [
+            "P0719",
+            "P0720"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0710",
+            "P0714",
+            "P0720"
+          ],
+          "answer": [
+            "P0710",
+            "P0703",
+            "P0709"
+          ],
+          "parsed": [
+            "P0710",
+            "P0703",
+            "P0709"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -0.1,
+          "answer": -10.3,
+          "parsed": -10.3,
+          "abs_error": -10.2,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 36,
+      "repeat": 1,
+      "text": "{\"q1\": 3738270, \"q2\": 10034640, \"q3\": \"P0733\", \"q4\": 5, \"q5\": \"P0738\", \"q6\": 351740, \"q7\": [\"P0725\", \"P0729\", \"P0730\"], \"q8\": [\"P0733\", \"P0736\", \"P0739\"], \"q9\": -2.3}",
+      "input_tokens": 2599,
+      "output_tokens": 128,
+      "seconds": 81.92488549999871,
+      "answers": {
+        "q1": 3738270,
+        "q2": 10034640,
+        "q3": "P0733",
+        "q4": 5,
+        "q5": "P0738",
+        "q6": 351740,
+        "q7": [
+          "P0725",
+          "P0729",
+          "P0730"
+        ],
+        "q8": [
+          "P0733",
+          "P0736",
+          "P0739"
+        ],
+        "q9": -2.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 2228490,
+          "answer": 3738270,
+          "parsed": 3738270.0,
+          "rel_error": 0.6774901390627734,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 683802,
+          "answer": 10034640,
+          "parsed": 10034640.0,
+          "rel_error": 13.674774276764326,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0723",
+          "answer": "P0733",
+          "parsed": [
+            "P0733"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 4,
+          "answer": 5,
+          "parsed": 5.0,
+          "correct": false,
+          "abs_error": 1.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0732",
+          "answer": "P0738",
+          "parsed": [
+            "P0738"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 473160,
+          "answer": 351740,
+          "parsed": 351740.0,
+          "rel_error": -0.2566150984867698,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0722",
+            "P0729",
+            "P0731",
+            "P0733",
+            "P0738"
+          ],
+          "answer": [
+            "P0725",
+            "P0729",
+            "P0730"
+          ],
+          "parsed": [
+            "P0725",
+            "P0729",
+            "P0730"
+          ],
+          "correct": false,
+          "missing": [
+            "P0722",
+            "P0731",
+            "P0733",
+            "P0738"
+          ],
+          "extra": [
+            "P0725",
+            "P0730"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0738",
+            "P0740",
+            "P0722"
+          ],
+          "answer": [
+            "P0733",
+            "P0736",
+            "P0739"
+          ],
+          "parsed": [
+            "P0733",
+            "P0736",
+            "P0739"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 14.6,
+          "answer": -2.3,
+          "parsed": -2.3,
+          "abs_error": -16.9,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 37,
+      "repeat": 1,
+      "text": "{\"q1\": 4954140, \"q2\": 2690340, \"q3\": \"P0754\", \"q4\": 1, \"q5\": \"P0758\", \"q6\": 1230330, \"q7\": [\"P0749\", \"P0759\"], \"q8\": [\"P0760\", \"P0744\", \"P0748\"], \"q9\": -15.3}",
+      "input_tokens": 2623,
+      "output_tokens": 122,
+      "seconds": 84.77238459999899,
+      "answers": {
+        "q1": 4954140,
+        "q2": 2690340,
+        "q3": "P0754",
+        "q4": 1,
+        "q5": "P0758",
+        "q6": 1230330,
+        "q7": [
+          "P0749",
+          "P0759"
+        ],
+        "q8": [
+          "P0760",
+          "P0744",
+          "P0748"
+        ],
+        "q9": -15.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3781370,
+          "answer": 4954140,
+          "parsed": 4954140.0,
+          "rel_error": 0.3101442069937615,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1325672,
+          "answer": 2690340,
+          "parsed": 2690340.0,
+          "rel_error": 1.0294160244766428,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0757",
+          "answer": "P0754",
+          "parsed": [
+            "P0754"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 9,
+          "answer": 1,
+          "parsed": 1.0,
+          "correct": false,
+          "abs_error": -8.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0753",
+          "answer": "P0758",
+          "parsed": [
+            "P0758"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 1178470,
+          "answer": 1230330,
+          "parsed": 1230330.0,
+          "rel_error": 0.044006211443651515,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0743",
+            "P0751",
+            "P0754",
+            "P0757",
+            "P0760"
+          ],
+          "answer": [
+            "P0749",
+            "P0759"
+          ],
+          "parsed": [
+            "P0749",
+            "P0759"
+          ],
+          "correct": false,
+          "missing": [
+            "P0743",
+            "P0751",
+            "P0754",
+            "P0757",
+            "P0760"
+          ],
+          "extra": [
+            "P0749",
+            "P0759"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0760",
+            "P0748",
+            "P0754"
+          ],
+          "answer": [
+            "P0760",
+            "P0744",
+            "P0748"
+          ],
+          "parsed": [
+            "P0760",
+            "P0744",
+            "P0748"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 5.9,
+          "answer": -15.3,
+          "parsed": -15.3,
+          "abs_error": -21.2,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 38,
+      "repeat": 1,
+      "text": "{\n  \"q1\": 3867400,\n  \"q2\": 1628120,\n  \"q3\": \"P0778\",\n  \"q4\": 10,\n  \"q5\": \"P0775\",\n  \"q6\": 986070,\n  \"q7\": [\"P0769\", \"P0770\", \"P0779\"],\n  \"q8\": [\"P0764\", \"P0763\", \"P0778\"],\n  \"q9\": -12.4\n}",
+      "input_tokens": 2608,
+      "output_tokens": 140,
+      "seconds": 83.85191699999996,
+      "answers": {
+        "q1": 3867400,
+        "q2": 1628120,
+        "q3": "P0778",
+        "q4": 10,
+        "q5": "P0775",
+        "q6": 986070,
+        "q7": [
+          "P0769",
+          "P0770",
+          "P0779"
+        ],
+        "q8": [
+          "P0764",
+          "P0763",
+          "P0778"
+        ],
+        "q9": -12.4
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3295020,
+          "answer": 3867400,
+          "parsed": 3867400.0,
+          "rel_error": 0.17371062998100165,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1020556,
+          "answer": 1628120,
+          "parsed": 1628120.0,
+          "rel_error": 0.5953264691011566,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0762",
+          "answer": "P0778",
+          "parsed": [
+            "P0778"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 5,
+          "answer": 10,
+          "parsed": 10.0,
+          "correct": false,
+          "abs_error": 5.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0777",
+          "answer": "P0775",
+          "parsed": [
+            "P0775"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 1818510,
+          "answer": 986070,
+          "parsed": 986070.0,
+          "rel_error": -0.45775937443291487,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0762",
+            "P0763",
+            "P0764",
+            "P0765",
+            "P0766",
+            "P0767",
+            "P0770",
+            "P0772",
+            "P0774",
+            "P0775",
+            "P0780"
+          ],
+          "answer": [
+            "P0769",
+            "P0770",
+            "P0779"
+          ],
+          "parsed": [
+            "P0769",
+            "P0770",
+            "P0779"
+          ],
+          "correct": false,
+          "missing": [
+            "P0762",
+            "P0763",
+            "P0764",
+            "P0765",
+            "P0766",
+            "P0767",
+            "P0772",
+            "P0774",
+            "P0775",
+            "P0780"
+          ],
+          "extra": [
+            "P0769",
+            "P0779"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0763",
+            "P0764",
+            "P0762"
+          ],
+          "answer": [
+            "P0764",
+            "P0763",
+            "P0778"
+          ],
+          "parsed": [
+            "P0764",
+            "P0763",
+            "P0778"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": 4.3,
+          "answer": -12.4,
+          "parsed": -12.4,
+          "abs_error": -16.7,
+          "correct": "False"
+        }
+      ]
+    },
+    {
+      "batch": 39,
+      "repeat": 1,
+      "text": "{\"q1\": 5135940, \"q2\": 2183760, \"q3\": \"P0784\", \"q4\": 11, \"q5\": \"P0794\", \"q6\": 336360, \"q7\": [\"P0783\", \"P0787\", \"P0790\", \"P0791\", \"P0793\", \"P0796\", \"P0799\"], \"q8\": [\"P0792\", \"P0797\", \"P0784\"], \"q9\": -14.3}",
+      "input_tokens": 2617,
+      "output_tokens": 157,
+      "seconds": 90.46033960000022,
+      "answers": {
+        "q1": 5135940,
+        "q2": 2183760,
+        "q3": "P0784",
+        "q4": 11,
+        "q5": "P0794",
+        "q6": 336360,
+        "q7": [
+          "P0783",
+          "P0787",
+          "P0790",
+          "P0791",
+          "P0793",
+          "P0796",
+          "P0799"
+        ],
+        "q8": [
+          "P0792",
+          "P0797",
+          "P0784"
+        ],
+        "q9": -14.3
+      },
+      "scores": [
+        {
+          "qid": "q1",
+          "kind": "number",
+          "truth": 3967080,
+          "answer": 5135940,
+          "parsed": 5135940.0,
+          "rel_error": 0.2946398862639523,
+          "correct": false
+        },
+        {
+          "qid": "q2",
+          "kind": "number",
+          "truth": 1371404,
+          "answer": 2183760,
+          "parsed": 2183760.0,
+          "rel_error": 0.5923535296674065,
+          "correct": false
+        },
+        {
+          "qid": "q3",
+          "kind": "item",
+          "truth": "P0797",
+          "answer": "P0784",
+          "parsed": [
+            "P0784"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q4",
+          "kind": "count",
+          "truth": 3,
+          "answer": 11,
+          "parsed": 11.0,
+          "correct": false,
+          "abs_error": 8.0
+        },
+        {
+          "qid": "q5",
+          "kind": "item",
+          "truth": "P0783",
+          "answer": "P0794",
+          "parsed": [
+            "P0794"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q6",
+          "kind": "number",
+          "truth": 334550,
+          "answer": 336360,
+          "parsed": 336360.0,
+          "rel_error": 0.005410252578089972,
+          "correct": false
+        },
+        {
+          "qid": "q7",
+          "kind": "set",
+          "truth": [
+            "P0782",
+            "P0784",
+            "P0786",
+            "P0789",
+            "P0790",
+            "P0794",
+            "P0795",
+            "P0797"
+          ],
+          "answer": [
+            "P0783",
+            "P0787",
+            "P0790",
+            "P0791",
+            "P0793",
+            "P0796",
+            "P0799"
+          ],
+          "parsed": [
+            "P0783",
+            "P0787",
+            "P0790",
+            "P0791",
+            "P0793",
+            "P0796",
+            "P0799"
+          ],
+          "correct": false,
+          "missing": [
+            "P0782",
+            "P0784",
+            "P0786",
+            "P0789",
+            "P0794",
+            "P0795",
+            "P0797"
+          ],
+          "extra": [
+            "P0783",
+            "P0787",
+            "P0791",
+            "P0793",
+            "P0796",
+            "P0799"
+          ]
+        },
+        {
+          "qid": "q8",
+          "kind": "ranked",
+          "truth": [
+            "P0797",
+            "P0781",
+            "P0792"
+          ],
+          "answer": [
+            "P0792",
+            "P0797",
+            "P0784"
+          ],
+          "parsed": [
+            "P0792",
+            "P0797",
+            "P0784"
+          ],
+          "correct": false
+        },
+        {
+          "qid": "q9",
+          "kind": "number",
+          "truth": -2.9,
+          "answer": -14.3,
+          "parsed": -14.3,
+          "abs_error": -11.4,
+          "correct": "False"
+        }
+      ]
+    }
+  ]
+}
